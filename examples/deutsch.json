@@ -1,0 +1,346 @@
+{
+  "subject": "Deutsch",
+  "duration_minutes": 45,
+  "reading_minutes": 5,
+  "review_minutes": 5,
+  "total_points": 40,
+  "reference_year": 2025,
+  "reading_title": "Der Koffer mit den Samen",
+  "reading_lines": [
+    "\u00a0\u00a0\u00a0Am Dienstag trägt ein Kind einen alten Koffer in die Schule.",
+    "Der Koffer soll im Flur stehen. In der Pause können Kinder",
+    "dort Samen aus ihrem Garten tauschen. Wer keine Samen hat,",
+    "darf trotzdem ein Tütchen mitnehmen. Neben dem Koffer steht",
+    "eine Gießkanne mit gesammeltem Regenwasser für das Beet.",
+    "\u00a0\u00a0\u00a0In der ersten Pause liegt ein Tütchen ohne Aufschrift da.",
+    "Von außen sieht man nicht, was darin steckt. Darum soll",
+    "auf jedem Tütchen der Name der Pflanze stehen. Auf die",
+    "Rückseite kommt der Monat, in dem man die Samen säen kann.",
+    "So werfen die Kinder nicht aus Versehen Samen in die Erde,",
+    "wenn es draußen für die Pflanze noch nicht warm genug ist.",
+    "\u00a0\u00a0\u00a0Ein Kind bringt trockene Bohnensamen in einem Becher mit.",
+    "Zuerst faltet es aus einem Blatt Papier ein kleines Tütchen.",
+    "Dann schreibt es den Namen der Pflanze und den Monat darauf.",
+    "Zuletzt schüttet es die Samen aus dem Becher in das Tütchen.",
+    "Die fertige Tüte legt das Kind in das linke Fach im Koffer.",
+    "Im rechten Fach liegen Zettel mit Tipps für das Pflanzen.",
+    "\u00a0\u00a0\u00a0Am Freitag ist das linke Fach fast leer. Ein Kind zeigt",
+    "auf die letzte Tüte mit Bohnen. Es will sie nicht mitnehmen,",
+    "sondern lieber gemeinsam mit anderen im Schulbeet säen.",
+    "Die Kinder stecken am Rand des Beets ein Schild in die Erde.",
+    "Darauf steht: Hier wachsen bald Bohnen für unsere Klasse."
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "pattern": "D01",
+      "points": 1,
+      "minutes": 2,
+      "prompt": "An welchem Wochentag bringt das Kind den Koffer in die Schule? Ein Wort reicht.",
+      "solution": "Am Dienstag (Zeile 1).",
+      "rubric": [{"criterion": "Dienstag ist eindeutig genannt. Ein Zeilenbeleg ist hier nicht verlangt.", "points": 1}],
+      "answer_lines": 1
+    },
+    {
+      "id": 2,
+      "pattern": "D01",
+      "points": 3,
+      "minutes": 2,
+      "prompt": "Schreibe zu a), b) und c) jeweils richtig oder falsch. Gib zu jeder Antwort die passende Zeile oder den passenden Zeilenbereich an.\na) Nur wer selbst Samen mitbringt, darf ein Tütchen mitnehmen.\nb) Das gesammelte Regenwasser ist für das Beet gedacht.\nc) Am Freitag ist das linke Fach ganz leer.",
+      "solution": "a) falsch (Zeilen 3–4); b) richtig (Zeilen 4–5); c) falsch (Zeile 18: fast leer). Zeile 4, 5 beziehungsweise 18 allein reicht als Beleg.",
+      "rubric": [
+        {"criterion": "a) Falsch ist eindeutig gewählt.", "points": 0.5},
+        {"criterion": "a) Zeile 4 ist genannt, gegebenenfalls zusammen mit Zeile 3. Den Beleg unabhängig vom Urteil werten.", "points": 0.5},
+        {"criterion": "b) Richtig ist eindeutig gewählt.", "points": 0.5},
+        {"criterion": "b) Zeile 5 ist genannt, gegebenenfalls zusammen mit Zeile 4. Den Beleg unabhängig vom Urteil werten.", "points": 0.5},
+        {"criterion": "c) Falsch ist eindeutig gewählt.", "points": 0.5},
+        {"criterion": "c) Zeile 18 ist genannt, gegebenenfalls zusammen mit Zeile 19. Den Beleg unabhängig vom Urteil werten.", "points": 0.5}
+      ],
+      "answer_lines": 3
+    },
+    {
+      "id": 3,
+      "pattern": "D01",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "In Zeile 6 steht das Wort „Aufschrift“. Was ist damit hier gemeint? Erkläre es kurz.",
+      "solution": "Das, was außen auf dem Samentütchen steht, zum Beispiel der Name der Pflanze (Zeilen 6–9).",
+      "rubric": [{"criterion": "Die Antwort erklärt sinngemäß, dass etwas auf dem Tütchen geschrieben steht, oder nennt eine eindeutig als Aufschrift beschriebene Textangabe. Der Inhalt der Tüte allein genügt nicht.", "points": 1}],
+      "answer_lines": 1
+    },
+    {
+      "id": 4,
+      "pattern": "D01",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Welches Satzende passt laut Text? Schreibe für jeden Satzanfang genau einen Buchstaben auf.\n1. Samen aus dem eigenen Garten …\n2. Die Zettel im rechten Fach …\nA. … enthalten Tipps für das Pflanzen.\nB. … bleiben beim Tausch immer im Becher.\nC. … können zum Tauschen mitgebracht werden.",
+      "solution": "1 → C (Zeilen 2–3); 2 → A (Zeile 17). B passt nicht: Die Samen kommen aus dem Becher ins Tütchen (Zeile 15); die Zettel liegen im Fach (Zeile 17).",
+      "rubric": [
+        {"criterion": "Für Satzanfang 1 ist nur C ausgewählt.", "points": 1},
+        {"criterion": "Für Satzanfang 2 ist nur A ausgewählt.", "points": 1}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 5,
+      "pattern": "D01",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Warum stehen der Name der Pflanze und der Monat zum Säen auf dem Tütchen? Nenne für jede Angabe einen Grund aus den Zeilen 6 bis 11. Stichwörter reichen.",
+      "solution": "Pflanzenname: Man weiß, welche Samen im Tütchen sind (Zeilen 6–8). Monat zum Säen: Die Kinder wissen, wann sie säen können, und säen die Samen nicht zu früh, wenn es noch zu kalt ist (Zeilen 9–11).",
+      "rubric": [
+        {"criterion": "Der Name verrät, welche Pflanze beziehungsweise welche Samen im Tütchen sind. Sinngemäße Antwort genügt.", "points": 1},
+        {"criterion": "Der Monat hilft, zur passenden Zeit zu säen beziehungsweise nicht zu früh oder bei zu großer Kälte zu säen. Sinngemäße Antwort genügt.", "points": 1}
+      ],
+      "answer_lines": 2
+    },
+    {
+      "id": 6,
+      "pattern": "D01",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Welche Überschrift passt am besten zu Zeile 18 bis 22? Schreibe genau einen Buchstaben auf.\nA. Ein neuer Koffer für die Schule\nB. Bohnen für das Schulbeet\nC. So faltet man ein Tütchen",
+      "solution": "B (Zeilen 19–22): Ein Kind schlägt gemeinsames Säen im Schulbeet vor. Ein Schild kündigt die Bohnen an. A und C passen nicht zu diesem Absatz.",
+      "rubric": [{"criterion": "Nur B ist ausgewählt. Eine Begründung ist nicht verlangt.", "points": 1}],
+      "answer_lines": 1
+    },
+    {
+      "id": 7,
+      "pattern": "D01",
+      "points": 3,
+      "minutes": 2,
+      "prompt": "Was macht das Kind, bevor es das fertige Tütchen in den Koffer legt? Schreibe zu Zuerst, Dann und Zuletzt je einen Schritt aus dem Text auf. Stichwörter reichen.",
+      "solution": "Zuerst: ein Tütchen aus Papier falten (Zeile 13). Dann: das Tütchen beschriften (Zeile 14). Zuletzt: die Samen aus dem Becher in das Tütchen füllen (Zeile 15).",
+      "rubric": [
+        {"criterion": "An erster Stelle steht, dass das Kind ein Tütchen faltet.", "points": 1},
+        {"criterion": "An zweiter Stelle steht, dass das Kind das Tütchen beschriftet. „Beschriften“ oder eine passende Angabe zur Aufschrift genügt.", "points": 1},
+        {"criterion": "An dritter Stelle steht, dass das Kind Samen ins Tütchen füllt. Der Becher muss nicht genannt sein.", "points": 1}
+      ],
+      "answer_lines": 3
+    },
+    {
+      "id": 8,
+      "pattern": "D05",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Der Weg führt durch mehrere W_lder. Setze a oder ä ein und schreibe das ganze Wort. Schreibe auch die Einzahl dazu.",
+      "solution": "Wälder; Einzahl: Wald. Die verwandte Form Wald zeigt das a, von dem sich das ä ableitet.",
+      "rubric": [
+        {"criterion": "Wälder ist richtig geschrieben.", "points": 0.5},
+        {"criterion": "Wald ist als richtige Einzahl notiert; ein Artikel ist nicht nötig.", "points": 0.5}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 9,
+      "pattern": "D06",
+      "points": 2,
+      "minutes": 1,
+      "prompt": "Zwei Nomen fangen mit einem kleinen Buchstaben an. Schreibe nur diese beiden Wörter richtig auf.\nAm kiosk kauft ein mann eine Zeitung.",
+      "solution": "Kiosk und Mann. Beide sind Nomen; Am am Satzanfang und Zeitung sind bereits richtig geschrieben.",
+      "rubric": [
+        {"criterion": "Kiosk ist mit großem K geschrieben.", "points": 1},
+        {"criterion": "Mann ist mit großem M geschrieben.", "points": 1}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 10,
+      "pattern": "D02",
+      "points": 3,
+      "minutes": 2,
+      "prompt": "Schreibe zu a), b) und c) das Wort mit dem richtigen Buchstaben auf. Schreibe jeweils ein verwandtes Wort dazu, das dir beim Prüfen hilft.\na) Der Ber_ ist hoch. (g oder k)\nb) Sie schrei_t einen Brief. (b oder p)\nc) Das Seil ist l_nger als die Schnur. (ä oder e)",
+      "solution": "a) Berg – Berge (g vor einem Vokal); b) schreibt – schreiben (b vor einem Vokal); c) länger – lang (ä aus dem a der verwandten Grundform).",
+      "rubric": [
+        {"criterion": "a) Berg ist richtig geschrieben.", "points": 0.5},
+        {"criterion": "a) Berge oder ein anderes passendes Prüfwort, in dem das g vor einem Vokal hörbar ist, steht dabei.", "points": 0.5},
+        {"criterion": "b) schreibt ist richtig geschrieben.", "points": 0.5},
+        {"criterion": "b) schreiben oder ein anderes passendes Prüfwort, in dem das b vor einem Vokal hörbar ist, steht dabei.", "points": 0.5},
+        {"criterion": "c) länger ist richtig geschrieben.", "points": 0.5},
+        {"criterion": "c) lang oder ein anderes passendes verwandtes Prüfwort mit a steht dabei.", "points": 0.5}
+      ],
+      "answer_lines": 3
+    },
+    {
+      "id": 11,
+      "pattern": "D07",
+      "points": 2,
+      "minutes": 1,
+      "prompt": "In diesem Satz sind zwei Wörter falsch geschrieben. Schreibe nur diese beiden Wörter richtig auf.\nIm Somer schlafen wir im Zellt.",
+      "solution": "Sommer (mm); Zelt (ein l). Der vollständige Satz lautet: Im Sommer schlafen wir im Zelt.",
+      "rubric": [
+        {"criterion": "Sommer ist richtig geschrieben.", "points": 1},
+        {"criterion": "Zelt ist richtig geschrieben.", "points": 1}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 12,
+      "pattern": "D08",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Schreibe den Satz ab und ergänze die vier fehlenden Satzzeichen. Der Begleitsatz steht vorn.\nDer Trainer fragt Gehen wir hinein",
+      "solution": "Der Trainer fragt: „Gehen wir hinein?“",
+      "rubric": [
+        {"criterion": "Doppelpunkt nach fragt.", "points": 0.5},
+        {"criterion": "Öffnendes Anführungszeichen vor Gehen.", "points": 0.5},
+        {"criterion": "Fragezeichen nach hinein, innerhalb der wörtlichen Rede.", "points": 0.5},
+        {"criterion": "Schließendes Anführungszeichen am Ende der wörtlichen Rede. Fehlt das Fragezeichen, den richtigen Abschluss direkt nach hinein trotzdem werten.", "points": 0.5}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 13,
+      "pattern": "D09",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Hier fehlen die Lücken zwischen den Wörtern und manche Wörter müssen groß anfangen. Schreibe den Satz richtig auf.\nmorgensknarrtdieholztreppe.",
+      "solution": "Morgens knarrt die Holztreppe.",
+      "rubric": [
+        {"criterion": "Genau die Wortgrenzen nach morgens, knarrt und die sind gesetzt, unabhängig von der Großschreibung.", "points": 0.5},
+        {"criterion": "Nur der Satzanfang Morgens und das Nomen Holztreppe beginnen groß, unabhängig von fehlenden oder überzähligen Lücken.", "points": 0.5}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 14,
+      "pattern": "D10",
+      "points": 2,
+      "minutes": 1,
+      "prompt": "Bilde zu a) und b) jeweils ein zusammengesetztes Nomen. Verwende die beiden Nomen aus der Beschreibung.\na) eine Bürste für die Schuhe\nb) ein Haus für Vögel",
+      "solution": "a) Schuhbürste (Schuh + Bürste); b) Vogelhaus (Vogel + Haus). Das zweite Nomen sagt, um welche Sache es sich handelt.",
+      "rubric": [
+        {"criterion": "a) Schuhbürste steht als zusammengeschriebenes Nomen. Ein Artikel ist nicht nötig.", "points": 1},
+        {"criterion": "b) Vogelhaus steht als zusammengeschriebenes Nomen. Ein Artikel ist nicht nötig.", "points": 1}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 15,
+      "pattern": "D03",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Der Eimer ist leer. Welche Wortart hat hier „leer“? Begründe kurz, woran du das erkennst.",
+      "solution": "Adjektiv (Wiewort): leer beschreibt, wie der Eimer ist. Eine passende Probe ist auch „ein leerer Eimer“.",
+      "rubric": [
+        {"criterion": "Adjektiv oder Wiewort ist genannt.", "points": 0.5},
+        {"criterion": "Eine passende Begründung erklärt, wie leer den Zustand des Eimers beschreibt, oder zeigt eine passende Formprobe.", "points": 0.5}
+      ],
+      "answer_lines": 2
+    },
+    {
+      "id": 16,
+      "pattern": "D11",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Auf dem Damm pfeift der Wind. Schreibe das Verb aus dem Satz und dann seine Grundform auf.",
+      "solution": "pfeift → pfeifen.",
+      "rubric": [
+        {"criterion": "pfeift ist als Verbform aus dem Satz notiert.", "points": 0.5},
+        {"criterion": "pfeifen ist als Grundform notiert.", "points": 0.5}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 17,
+      "pattern": "D12",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "malen – Malerin – ausmalen: Welche Buchstaben bilden in allen drei Wörtern den Wortstamm? Schreibe nur den Wortstamm auf.",
+      "solution": "mal (auch Mal): mal-en, Mal-er-in, aus-mal-en.",
+      "rubric": [{"criterion": "Genau die Buchstaben m, a, l sind als Stamm in dieser Reihenfolge angegeben. Groß- oder Kleinschreibung ist hier egal.", "points": 1}],
+      "answer_lines": 1
+    },
+    {
+      "id": 18,
+      "pattern": "D13",
+      "points": 2,
+      "minutes": 1,
+      "prompt": "Setze zu a) und b) das Adjektiv in der passenden Form ein. Schreibe nur die beiden veränderten Wörter auf.\na) Hier steht ein ___ Korb. (rund)\nb) Wir tragen den ___ Rucksack. (schwer)",
+      "solution": "a) runder (ein runder Korb: Nominativ, maskulin, Singular); b) schweren (den schweren Rucksack: Akkusativ, maskulin, Singular).",
+      "rubric": [
+        {"criterion": "a) runder ist mit der Endung -er eingesetzt.", "points": 1},
+        {"criterion": "b) schweren ist mit der Endung -en eingesetzt.", "points": 1}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 19,
+      "pattern": "D14",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Steigere hoch. Ergänze die beiden fehlenden Formen.\nhoch – ___ – am ___",
+      "solution": "hoch – höher – am höchsten.",
+      "rubric": [
+        {"criterion": "Die erste Lücke enthält höher.", "points": 0.5},
+        {"criterion": "Die zweite Lücke enthält höchsten. Auch die Antwort am höchsten ist richtig.", "points": 0.5}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 20,
+      "pattern": "D15",
+      "points": 3,
+      "minutes": 2,
+      "prompt": "Welche Zeitform hat der jeweilige Satz? Ordne zu: Präsens (Gegenwart), Präteritum (1. Vergangenheit), Perfekt (2. Vergangenheit).\na) Der Frosch sprang ins Gras.\nb) Ein Frosch ist auf den Stein gesprungen.\nc) Der Frosch springt ans Ufer.",
+      "solution": "a) Präteritum: sprang; b) Perfekt: ist gesprungen; c) Präsens: springt.",
+      "rubric": [
+        {"criterion": "a) Präteritum oder 1. Vergangenheit ist eindeutig zugeordnet.", "points": 1},
+        {"criterion": "b) Perfekt oder 2. Vergangenheit ist eindeutig zugeordnet.", "points": 1},
+        {"criterion": "c) Präsens oder Gegenwart ist eindeutig zugeordnet.", "points": 1}
+      ],
+      "answer_lines": 3
+    },
+    {
+      "id": 21,
+      "pattern": "D16",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Im Wort Kletterseil gibt der erste Teil an, wofür das Seil gedacht ist. Schreibe die Grundform dieses ersten Teils auf und nenne seine Wortart.",
+      "solution": "klettern (Verb). Der erste Teil Kletter- stammt von klettern; das ganze Wort Kletterseil ist dagegen ein Nomen.",
+      "rubric": [
+        {"criterion": "klettern ist als Grundform angegeben.", "points": 0.5},
+        {"criterion": "Verb, Zeitwort oder Tunwort ist als Wortart des ersten Teils angegeben.", "points": 0.5}
+      ],
+      "answer_lines": 1
+    },
+    {
+      "id": 22,
+      "pattern": "D17",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Schreibe zu a) und b) zuerst die Grundform des Verbs. Setze dann die jeweilige Verbform ins Präteritum (1. Vergangenheit). Die Person bleibt gleich.\na) du nimmst\nb) wir werfen",
+      "solution": "a) nehmen; du nahmst. b) werfen; wir warfen.",
+      "rubric": [
+        {"criterion": "a) nehmen ist als Grundform angegeben.", "points": 0.5},
+        {"criterion": "a) nahmst ist als Präteritumform angegeben; du muss nicht wiederholt werden.", "points": 0.5},
+        {"criterion": "b) werfen ist als Grundform angegeben.", "points": 0.5},
+        {"criterion": "b) warfen ist als Präteritumform angegeben; wir muss nicht wiederholt werden.", "points": 0.5}
+      ],
+      "answer_lines": 2
+    },
+    {
+      "id": 23,
+      "pattern": "D18",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Welche Verbform passt in den Satz? Schreibe nur eine der beiden Formen auf.\nDas Rattern der Wagen ___ die Gäste. (stört oder stören)",
+      "solution": "stört. Das Subjekt „Das Rattern der Wagen“ hat den Kern Rattern in der Einzahl; der Wagen ändert daran nichts.",
+      "rubric": [{"criterion": "Nur stört ist als passende Verbform ausgewählt. Eine Begründung ist nicht verlangt.", "points": 1}],
+      "answer_lines": 1
+    },
+    {
+      "id": 24,
+      "pattern": "D04",
+      "points": 1,
+      "minutes": 3,
+      "prompt": "Unter der Brücke findet das Mädchen einen glatten Stein.\nSchreibe zu jeder Frage das ganze passende Satzglied aus dem Satz ab.\na) Wo findet das Mädchen etwas?\nb) Wen oder was findet das Mädchen?",
+      "solution": "a) Unter der Brücke (Ortsangabe); b) einen glatten Stein (Akkusativobjekt).",
+      "rubric": [
+        {"criterion": "a) Die vollständige Wortgruppe unter der Brücke ist angegeben. Groß- oder Kleinschreibung von unter ist hier egal.", "points": 0.5},
+        {"criterion": "b) Die vollständige Wortgruppe einen glatten Stein ist angegeben.", "points": 0.5}
+      ],
+      "answer_lines": 2
+    }
+  ]
+}
