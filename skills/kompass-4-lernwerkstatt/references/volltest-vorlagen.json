@@ -1,0 +1,439 @@
+{
+  "version": "0.2.0",
+  "Mathematik": {
+    "subject": "Mathematik",
+    "duration_minutes": 45,
+    "reading_minutes": 0,
+    "review_minutes": 5,
+    "total_points": 40,
+    "reference_year": 2025,
+    "calibration": "heuristische Planung, nicht empirisch validiert",
+    "tasks": [
+      {
+        "id": 1,
+        "pattern": "M05",
+        "domain": "Zahlen und Operationen",
+        "label": "Addition und Subtraktion",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 2,
+        "pattern": "M03",
+        "domain": "Zahlen und Operationen",
+        "label": "Einschrittige Sachaufgabe",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 3,
+        "pattern": "M06",
+        "domain": "Zahlen und Operationen",
+        "label": "Nachbarzehner",
+        "points": 2,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 4,
+        "pattern": "M01",
+        "domain": "Zahlen und Operationen",
+        "label": "Multiplikation und Division",
+        "points": 3,
+        "minutes": 3,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 5,
+        "pattern": "M07",
+        "domain": "Zahlen und Operationen",
+        "label": "Zahlenfolge mit Wechselregel",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 6,
+        "pattern": "M08",
+        "domain": "Zahlen und Operationen",
+        "label": "Passende Darstellungen einer Multiplikation",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 7,
+        "pattern": "M09",
+        "domain": "Zahlen und Operationen",
+        "label": "Zahlenmauer anordnen und begründen",
+        "points": 2,
+        "minutes": 3,
+        "difficulty": "erweitert"
+      },
+      {
+        "id": 8,
+        "pattern": "M10",
+        "domain": "Zahlen und Operationen",
+        "label": "Stellenwerte mit Bündeln",
+        "points": 2,
+        "minutes": 1,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 9,
+        "pattern": "M11",
+        "domain": "Zahlen und Operationen",
+        "label": "Zahl in der Mitte",
+        "points": 2,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 10,
+        "pattern": "M12",
+        "domain": "Zahlen und Operationen",
+        "label": "Rechenvorteil erklären oder ergänzen",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 11,
+        "pattern": "M13",
+        "domain": "Raum und Form",
+        "label": "Figuren zu Rechteck zusammensetzen",
+        "points": 1,
+        "minutes": 2,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 12,
+        "pattern": "M14",
+        "domain": "Raum und Form",
+        "label": "Flächeninhalte vergleichen",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 13,
+        "pattern": "M15",
+        "domain": "Raum und Form",
+        "label": "Gedrehte Figur wiedererkennen",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 14,
+        "pattern": "M16",
+        "domain": "Raum und Form",
+        "label": "Alle Symmetrieachsen",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 15,
+        "pattern": "M17",
+        "domain": "Raum und Form",
+        "label": "Ansicht eines Würfelgebäudes",
+        "points": 2,
+        "minutes": 3,
+        "difficulty": "erweitert"
+      },
+      {
+        "id": 16,
+        "pattern": "M18",
+        "domain": "Raum und Form",
+        "label": "Würfelnetz ergänzen",
+        "points": 1,
+        "minutes": 2,
+        "difficulty": "erweitert"
+      },
+      {
+        "id": 17,
+        "pattern": "M19",
+        "domain": "Größen und Messen",
+        "label": "Preise und Rückgeld",
+        "points": 3,
+        "minutes": 3,
+        "difficulty": "erweitert"
+      },
+      {
+        "id": 18,
+        "pattern": "M20",
+        "domain": "Größen und Messen",
+        "label": "Zeitpunkt nach Zeitspanne",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 19,
+        "pattern": "M21",
+        "domain": "Größen und Messen",
+        "label": "Passende Größenangaben",
+        "points": 2,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 20,
+        "pattern": "M02",
+        "domain": "Größen und Messen",
+        "label": "Längen vergleichen und umrechnen",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 21,
+        "pattern": "M04",
+        "domain": "Daten und Zufall",
+        "label": "Sicher und möglich",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 22,
+        "pattern": "M22",
+        "domain": "Daten und Zufall",
+        "label": "Gleiche Gewinnchance herstellen",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "erweitert"
+      }
+    ]
+  },
+  "Deutsch": {
+    "subject": "Deutsch",
+    "duration_minutes": 45,
+    "reading_minutes": 5,
+    "review_minutes": 5,
+    "total_points": 40,
+    "reference_year": 2025,
+    "calibration": "heuristische Planung, nicht empirisch validiert",
+    "tasks": [
+      {
+        "id": 1,
+        "pattern": "D01",
+        "domain": "Lesen",
+        "label": "Information finden",
+        "points": 1,
+        "minutes": 2,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 2,
+        "pattern": "D01",
+        "domain": "Lesen",
+        "label": "Aussagen prüfen und Zeilen belegen",
+        "points": 3,
+        "minutes": 2,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 3,
+        "pattern": "D01",
+        "domain": "Lesen",
+        "label": "Begriff aus dem Text erklären",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 4,
+        "pattern": "D01",
+        "domain": "Lesen",
+        "label": "Zusammenpassende Satzteile",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 5,
+        "pattern": "D01",
+        "domain": "Lesen",
+        "label": "Zwei Gründe aus dem Text",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "erweitert"
+      },
+      {
+        "id": 6,
+        "pattern": "D01",
+        "domain": "Lesen",
+        "label": "Absatzüberschrift wählen",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 7,
+        "pattern": "D01",
+        "domain": "Lesen",
+        "label": "Ablauf mit drei Schritten ergänzen",
+        "points": 3,
+        "minutes": 2,
+        "difficulty": "erweitert"
+      },
+      {
+        "id": 8,
+        "pattern": "D05",
+        "domain": "Rechtschreiben",
+        "label": "Wortfamilie und Schreibweise",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 9,
+        "pattern": "D06",
+        "domain": "Rechtschreiben",
+        "label": "Groß- und Kleinschreibung",
+        "points": 2,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 10,
+        "pattern": "D02",
+        "domain": "Rechtschreiben",
+        "label": "Drei Wörter mit Strategien prüfen",
+        "points": 3,
+        "minutes": 2,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 11,
+        "pattern": "D07",
+        "domain": "Rechtschreiben",
+        "label": "Zwei Fehler korrigieren",
+        "points": 2,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 12,
+        "pattern": "D08",
+        "domain": "Rechtschreiben",
+        "label": "Wörtliche Rede",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "erweitert"
+      },
+      {
+        "id": 13,
+        "pattern": "D09",
+        "domain": "Rechtschreiben",
+        "label": "Wortgrenzen und Großschreibung",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 14,
+        "pattern": "D10",
+        "domain": "Sprachgebrauch",
+        "label": "Zusammengesetzte Nomen",
+        "points": 2,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 15,
+        "pattern": "D03",
+        "domain": "Sprachgebrauch",
+        "label": "Wortart begründen",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 16,
+        "pattern": "D11",
+        "domain": "Sprachgebrauch",
+        "label": "Verb und Grundform",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 17,
+        "pattern": "D12",
+        "domain": "Sprachgebrauch",
+        "label": "Wortstamm",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 18,
+        "pattern": "D13",
+        "domain": "Sprachgebrauch",
+        "label": "Adjektive passend beugen",
+        "points": 2,
+        "minutes": 1,
+        "difficulty": "grundlegend"
+      },
+      {
+        "id": 19,
+        "pattern": "D14",
+        "domain": "Sprachgebrauch",
+        "label": "Adjektive steigern",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 20,
+        "pattern": "D15",
+        "domain": "Sprachgebrauch",
+        "label": "Drei Zeitformen zuordnen",
+        "points": 3,
+        "minutes": 2,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 21,
+        "pattern": "D16",
+        "domain": "Sprachgebrauch",
+        "label": "Bestimmungswort und Wortart",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "erweitert"
+      },
+      {
+        "id": 22,
+        "pattern": "D17",
+        "domain": "Sprachgebrauch",
+        "label": "Verbformen bilden",
+        "points": 2,
+        "minutes": 2,
+        "difficulty": "erweitert"
+      },
+      {
+        "id": 23,
+        "pattern": "D18",
+        "domain": "Sprachgebrauch",
+        "label": "Subjekt und Prädikat abstimmen",
+        "points": 1,
+        "minutes": 1,
+        "difficulty": "mittel"
+      },
+      {
+        "id": 24,
+        "pattern": "D04",
+        "domain": "Sprachgebrauch",
+        "label": "Satzglieder in einem Hauptsatz",
+        "points": 1,
+        "minutes": 3,
+        "difficulty": "erweitert"
+      }
+    ]
+  }
+}

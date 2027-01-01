@@ -1,0 +1,10 @@
+/.local/
+/.venv*/
+/.hermes/
+/dist/
+/.pytest_cache/
+__pycache__/
+*.py[cod]
+*.pdf
+.env
+.env.*

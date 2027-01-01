@@ -1,0 +1,25 @@
+{
+  "2024": {
+    "school_year": "2024/2025",
+    "source_url": "https://web.archive.org/web/20251124052403id_/https://ibbw-bw.de/,Lde/Startseite/Kompetenzmessung/kompass4-2024-konzeption",
+    "scope": "Beide verlinkten Haupttermin-Testhefte 2024",
+    "statement": "Die Aufgaben werden unter der Lizenz „CC BY-NC-ND“ veröffentlicht.",
+    "version": "4.0 International im anschließenden Lizenznamen genannt",
+    "archive_html_sha256": "ced2f881933657e0a8eeb2794d6b0fb97de3b96114de192e912c312564f9fea6"
+  },
+  "2025": {
+    "school_year": "2025/2026",
+    "source_url": "https://ibbw-bw.de/,Lde/Startseite/Pruefungen+_+Lernstandserhebungen/Kompass+4-+Konzeption",
+    "scope": "Beide bei Abruf am 25.11.2026 auf der offiziellen Seite verlinkten Haupttermin-Testhefte 2025 (historischer Nachweis; Live-Seite aktualisiert).",
+    "statement": "Die Aufgaben werden unter der Lizenz „CC BY-NC-ND“ veröffentlicht.",
+    "version": "4.0, verlinkt auf Creative Commons"
+  },
+  "2026": {
+    "school_year": "2026/2027",
+    "source_url": "https://ibbw-bw.de/%2CLde_DE/Startseite/Pruefungen%2B_%2BLernstandserhebungen/Kompass%2B4-%2BKonzeption",
+    "scope": "Beide verlinkten Haupttermin-Testhefte 2026",
+    "statement": "IBBW kennzeichnet die Aufgaben mit CC BY-NC-ND, mit Link zur Lizenzfassung 4.0 International.",
+    "version": "4.0 International"
+  },
+  "checked_date": "2026-12-05"
+}
