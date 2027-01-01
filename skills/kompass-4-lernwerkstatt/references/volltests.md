@@ -73,7 +73,7 @@ Ein JSON-Objekt mit `subject` (Deutsch/Mathematik), `duration_minutes: 45`, `ref
 
 `python3 scripts/testwerkzeug.py score test.json --earned erreichte_punkte.json`
 
-Für `--earned` eine JSON-Zuordnung der Aufgabennummern zu erreichten Punkten verwenden, z. B. `{"1": 2, "2": 1}`; fehlende Aufgaben nur mit ausdrücklicher Einwilligung als 0 werten, sonst als noch offen ausweisen.
+Für `--earned` eine JSON-Zuordnung der Aufgabennummern zu erreichten Punkten verwenden, z. B. `{"1": 2, "2": 1}`; fehlende Aufgaben nur nach Abschluss ausdrücklich mit `--missing-zero` als 0 werten, sonst als noch offen ausweisen. Fehlerhafte Aufgaben einzeln mit `--exclude NUMMER` aus Zähler und Nenner herausnehmen; die unveränderte Vorlage behält 40 Punkte.
 
 Prozent = erreichte Punkte / erreichbare Punkte × 100. Bei 30 von 40 Punkten sind das 75 Prozent. Keine Prozentzahl der richtig gelösten Hauptaufgaben verwenden. Bei zwei Fachtests die Prozente je Fach und auf Wunsch ihr arithmetisches Mittel ausweisen; dieses von einer nach Punktmaxima gewichteten Gesamtquote unterscheiden. Aus eigenen Tests keine amtliche Schulartempfehlung ableiten.
 

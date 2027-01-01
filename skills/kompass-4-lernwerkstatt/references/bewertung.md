@@ -10,7 +10,7 @@ Erreichte Punkte addieren und durch die Summe der maximalen Aufgabenpunkte teile
 
 Eine leere Antwort bei abgeschlossener Bearbeitung = 0 Punkte; alle gültigen Aufgaben bleiben im Nenner. Wenn die Korrektur noch nicht abgeschlossen ist, fehlende Angaben als offen ausweisen und noch keinen endgültigen Prozentwert nennen. Keine automatischen Nullwerte ohne Kontext.
 
-Fehlerhafte oder unlösbare Aufgabe entfernen: zugehörige erreichte Punkte und Maximum aus der Rechnung herausnehmen, die Streichung nennen. Beispiel 30 von 40, fehlerhafte Aufgabe mit 2 möglichen und 1 vergebenen Punkt: (30 − 1) / (40 − 2) × 100 = 76,3 Prozent. Nicht nur den Nenner verändern.
+Fehlerhafte oder unlösbare Aufgabe entfernen: zugehörige erreichte Punkte und Maximum aus der Rechnung herausnehmen, die Streichung nennen. Beispiel 30 von 40, fehlerhafte Aufgabe mit 2 möglichen und 1 vergebenen Punkt: (30 − 1) / (40 − 2) × 100 = 76,3 Prozent. Nicht nur den Nenner verändern. In der CLI pro Aufgabe `--exclude NUMMER` setzen, z. B. `score TEST.json --earned PUNKTE.json --exclude 2 --exclude 5`. `--missing-zero` erst nach ausdrücklichem Abschluss der Bearbeitung verwenden.
 
 Je Fach separat auswerten. Optionaler Mittelwert zweier Fachprozente: bei Deutsch 80 Prozent und Mathe 60 Prozent ergibt sich 70 Prozent. Bei unterschiedlich großen Maximalpunktzahlen ist das nicht zwingend dasselbe wie zusammengezählte Rohpunkte.
 

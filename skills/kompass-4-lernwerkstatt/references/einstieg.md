@@ -14,7 +14,7 @@ Fragen dürfen auf Deutsch, Italienisch, Englisch oder in einer anderen Sprache 
 
 ## Was enthalten ist
 
-Sechs unveränderte Original-PDFs: Deutsch und Mathematik, jeweils Haupttermin 2024 bis 2026. Quelle, Herausgeber, Lizenz und Dateiintegrität sind dokumentiert. Originale werden auf Wunsch mit ihren Quellen-/Lizenzhinweisen zurückgegeben. Neue Jahrgänge werden erst nach offizieller Veröffentlichung und Lizenzprüfung ergänzt.
+Im Register stehen sechs Originaltests für Deutsch und Mathematik, jeweils Haupttermin 2024 bis 2026. Das portable Paket enthält nur Quellenhinweise. Lokal abgelegte Originale können mit getrennten Quellen-/Lizenzhinweisen unverändert ausgegeben werden. Neue Jahrgänge erst nach offizieller Veröffentlichung und Lizenzprüfung ergänzen.
 
 Eigene vollständige Tests: je Fach 45 geplante Minuten, Mathematik 22 Aufgaben, Deutsch 24 Aufgaben, jeweils 40 eigene Übungspunkte. Die Vorlage orientiert sich am Umfang von 2025; 2026 ist die zweite qualitative Referenz für Aufgabenformate, Anspruch und Zeitplanung. Dazu gehören Kompetenzbereiche, Musterlösungen, klare Teilpunkte, Grafiken und Prozentrechnung. Die Zeit ist eine Schätzung und die Bewertung ist inoffiziell; es wird keine amtliche Schulartempfehlung daraus abgeleitet. Für kürzere Übungseinheiten können einzelne Themen ausgewählt werden.
 
@@ -22,7 +22,7 @@ Eltern können Material ausdrucken; das Kind arbeitet selbstständig. Anschließ
 
 ## Rechte und Qualität
 
-Eigene Projektmaterialien unter CC BY-NC-SA 4.0 nichtkommerziell nutzen, anpassen und weitergeben, soweit entsprechende Rechte bestehen. Quelle nennen, Lizenz verlinken und Änderungen kennzeichnen; veröffentlichte Bearbeitungen unter gleichen Bedingungen halten. Die beigefügten IBBW-Originale stehen separat unter CC BY-NC-ND 4.0 und werden unverändert weitergegeben. Sie dürfen nicht unter unsere Projektlizenz umetikettiert werden.
+Für eigene Materialien aus der Ausgangsversion gilt der bisherige Hinweis CC BY-NC-SA 4.0, soweit entsprechende Rechte bestehen. Der lokale Prüfkandidat erteilt keine neue Lizenz. Quelle nennen, Lizenz verlinken und Änderungen kennzeichnen; veröffentlichte Bearbeitungen unter gleichen Bedingungen halten. Die IBBW-Originale stehen separat unter CC BY-NC-ND 4.0. Das portable Paket enthält nur Quellenhinweise; lokal vorhandene Originale bleiben unverändert. Sie dürfen nicht unter unsere Projektlizenz umetikettiert werden.
 
 Das Projekt erhebt keine eigene Gebühr. Externe KI-Dienste haben eigene Zugangsbedingungen und eventuell Kosten. Eine absolute Verkaufssperre für alle unabhängigen KI-Ausgaben kann eine Lizenz nicht garantieren; siehe [lizenz.md](lizenz.md).
 

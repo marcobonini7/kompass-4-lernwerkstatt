@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate and render original practice tests; keep licensed originals byte-identical."""
 import argparse
-from decimal import Decimal, ROUND_HALF_UP
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 import hashlib
 import json
 import math
@@ -13,7 +13,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def dec(value):
-    d = Decimal(str(value))
+    try:
+        d = Decimal(str(value))
+    except InvalidOperation as error:
+        raise ValueError('Punkte und Zeiten müssen Zahlen sein.') from error
     if not d.is_finite():
         raise ValueError('Punkte und Zeiten müssen endlich sein.')
     return d
@@ -56,7 +59,7 @@ def validate(data):
     subject = data.get('subject')
     if subject not in ('Deutsch', 'Mathematik'):
         raise ValueError('Fach muss Deutsch oder Mathematik sein.')
-    blueprint = json.loads((ROOT / 'references/volltest-vorlagen.json').read_text())[subject]
+    blueprint = json.loads((ROOT / 'references/volltest-vorlagen.json').read_text(encoding='utf-8'))[subject]
     tasks = data.get('tasks', [])
     if len(tasks) != len(blueprint['tasks']):
         raise ValueError('Der Volltest hat nicht die erwartete Aufgabenzahl.')
@@ -108,13 +111,20 @@ def validate(data):
             'planned_minutes': str(minutes), 'time_validated_with_children': False}
 
 
-def score(data, earned, missing_zero=False):
+def score(data, earned, missing_zero=False, exclude=()):
     validate(data)
     if not isinstance(earned, dict):
         raise ValueError('Erreichte Punkte als Zuordnung von Aufgabennummern angeben.')
     expected = {str(t['id']): dec(t['points']) for t in data['tasks']}
     if set(earned) - set(expected):
         raise ValueError('Unbekannte Aufgabennummer in der Auswertung.')
+    omitted = set(exclude)
+    if omitted - set(expected):
+        raise ValueError('Unbekannte Aufgabennummer beim Ausschluss.')
+    expected = {key: value for key, value in expected.items() if key not in omitted}
+    if not expected:
+        raise ValueError('Nicht alle Aufgaben dürfen ausgeschlossen werden.')
+    earned = {key: value for key, value in earned.items() if key not in omitted}
     points = Decimal(0)
     for key, value in earned.items():
         value = dec(value)
@@ -124,7 +134,8 @@ def score(data, earned, missing_zero=False):
     missing = sorted(set(expected) - set(earned), key=int)
     maximum = sum(expected.values(), Decimal(0))
     result = {'earned_so_far': str(points), 'max_points': str(maximum),
-              'pending_tasks': missing, 'official_result': False}
+              'pending_tasks': missing, 'official_result': False,
+              'excluded_tasks': sorted(omitted, key=int)}
     if not missing or missing_zero:
         result['percent'] = str((points / maximum * 100).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP))
         result['missing_counted_as_zero'] = bool(missing)
@@ -265,11 +276,12 @@ def render(data, outdir):
                 story.append(PageBreak())
         else:
             story += [para('Jedes Kriterium unabhängig bewerten; sinngemäße Antworten und andere richtige Lösungswege anerkennen. Keine Minuspunkte. Folgefehler nicht mehrfach bestrafen. Nicht bearbeitet = 0, erst wenn die Bearbeitung beendet ist.'),
-                      para('Prozent = erreichte Punkte / 40 × 100. Beispiel: 30 Punkte = 75 %. Kein amtlicher Noten- oder Empfehlungsschlüssel.'), Spacer(1, 4*mm)]
-            rows = [['Aufgabe', 'Maximalpunkte', 'Erreichte Punkte']]
-            rows += [[str(t['id']), str(t['points']), ''] for t in data['tasks']]
-            rows += [['Summe', '40', ''], ['Prozent', 'Summe / 40 × 100', '']]
-            table = Table(rows, colWidths=[42*mm, 65*mm, 55*mm], repeatRows=1)
+                      para('Prozent = erreichte Punkte / erreichbare Punkte × 100. Ohne Ausschlüsse: 30 / 40 = 75 %. Fehlerhafte Aufgaben aus beiden Summen streichen. Kein amtlicher Noten- oder Empfehlungsschlüssel.'), Spacer(1, 4*mm)]
+            rows = [['Aufgabe', 'Maximalpunkte', 'Erreichte Punkte', 'Streichen']]
+            rows += [[str(t['id']), str(t['points']), '', ''] for t in data['tasks']]
+            rows += [['Summe gültiger Aufgaben', '', '', ''],
+                     ['Prozent', 'Erreicht / erreichbar × 100', '', '']]
+            table = Table(rows, colWidths=[54*mm, 52*mm, 33*mm, 23*mm], repeatRows=1)
             table.setStyle(TableStyle([('FONTNAME',(0,0),(-1,-1),face),
                                       ('FONTSIZE',(0,0),(-1,-1),9),
                                       ('GRID',(0,0),(-1,-1),.4,colors.HexColor('#aaaaaa')),
@@ -296,7 +308,7 @@ def render(data, outdir):
 
 
 def original(year, subject, outdir):
-    manifest = json.loads((ROOT / 'assets/originale.json').read_text())
+    manifest = json.loads((ROOT / 'assets/originale.json').read_text(encoding='utf-8'))
     entry = next((e for e in manifest['tests'] if e['year'] == year and e['subject'] == subject), None)
     if not entry or not entry.get('file'):
         raise ValueError('Original-PDF noch nicht im Paket vorhanden; keine Ersatzdatei erfinden.')
@@ -305,6 +317,18 @@ def original(year, subject, outdir):
     source = (ROOT / entry['file']).resolve()
     if ROOT.resolve() not in source.parents:
         raise ValueError('Ungültiger interner Dateipfad.')
+    evidence_url = entry.get('public_license_evidence_url', entry['license_evidence_url'])
+    if not source.exists():
+        return {
+            'status': 'source_only',
+            'title': entry['title'],
+            'publisher': entry['publisher'],
+            'license': entry['license'],
+            'license_url': entry['license_url'],
+            'source_evidence_url': evidence_url,
+            'verified_download_url': entry.get('verified_download_url'),
+            'message': 'Originaldatei nicht installiert. Nur den belegten Quellenhinweis anbieten.',
+        }
     if hashlib.sha256(source.read_bytes()).hexdigest() != entry['sha256']:
         raise ValueError('Die Originaldatei stimmt nicht mit der gespeicherten Prüfsumme überein.')
     target = Path(outdir); target.mkdir(parents=True, exist_ok=True)
@@ -317,22 +341,26 @@ def original(year, subject, outdir):
                               'Quelle: ' + entry['source_url'], 'Downloadquelle: ' + entry['download_url'],
                               entry.get('source_note', 'Offizielle Quelle; Jahrgang nach Deckblatt.'),
                               'Lizenz: ' + entry['license'],
-                              'Lizenznachweis: ' + entry['license_evidence_url'],
+                              'Lizenznachweis: ' + evidence_url,
                               'Datei unverändert. Keine Unterstützung oder Anerkennung dieses Projekts durch den Herausgeber behauptet.',
                               'Keine neue Lizenz durch die Lernwerkstatt. Keine Punkte, Lösungen, Logos oder Titelseiten in das Original eingefügt.',
-                              'SHA-256: ' + entry['sha256']]) + '\n')
+                              'SHA-256: ' + entry['sha256']]) + '\n', encoding='utf-8')
     return {'file': str(dest), 'attribution_file': str(note), 'unchanged': True, 'entry': entry}
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Eigene Übungstests prüfen, auswerten und als PDF erstellen.')
     sub = parser.add_subparsers(dest='command', required=True)
-    for command in ('validate', 'render', 'score'):
-        p = sub.add_parser(command); p.add_argument('input')
+    helps = {'validate': 'Volltest prüfen', 'render': 'Getrennte PDFs erzeugen',
+             'score': 'Übungspunkte auswerten'}
+    for command, help_text in helps.items():
+        p = sub.add_parser(command, help=help_text)
+        p.add_argument('input', help='Pfad zum Testdatensatz als JSON')
         if command == 'render': p.add_argument('--outdir', required=True)
         if command == 'score':
             p.add_argument('--earned', required=True)
             p.add_argument('--missing-zero', action='store_true')
+            p.add_argument('--exclude', action='append', default=[], metavar='AUFGABE')
     p = sub.add_parser('original')
     p.add_argument('year', type=int); p.add_argument('subject', choices=['Deutsch', 'Mathematik'])
     p.add_argument('--outdir', required=True)
@@ -340,10 +368,17 @@ def main():
     if args.command == 'original':
         result = original(args.year, args.subject, args.outdir)
     else:
-        data = json.loads(Path(args.input).read_text())
+        data = json.loads(Path(args.input).read_text(encoding='utf-8'))
         if args.command == 'validate': result = validate(data)
-        elif args.command == 'render': result = render(data, args.outdir)
-        else: result = score(data, json.loads(Path(args.earned).read_text()), args.missing_zero)
+        elif args.command == 'render':
+            try:
+                result = render(data, args.outdir)
+            except ModuleNotFoundError as error:
+                if error.name != 'reportlab':
+                    raise
+                raise ValueError('ReportLab fehlt. PDF-Erstellung nicht möglich. '
+                                 'Eine druckfreundliche Textfassung ohne Download anbieten.') from error
+        else: result = score(data, json.loads(Path(args.earned).read_text(encoding='utf-8')), args.missing_zero, args.exclude)
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 

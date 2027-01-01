@@ -1,9 +1,9 @@
 ---
 name: kompass-4-lernwerkstatt
-description: "Originaltests Kompass 4 Deutsch und Mathematik 2024–2026 unverändert als PDF mit Lizenzhinweisen ausgeben; eigene Themenübungen und vollständige 45-Minuten-Übungstests mit Punkten, Lösungen und Prozentrechnung erzeugen. Verwenden auch für mehrsprachige Elternerklärungen und spätere Ergänzung offiziell veröffentlichter Jahrgänge."
+description: "IBBW-Originale lokal unverändert ausgeben oder belegte Quellen nennen; eigene Themenübungen und vollständige 45-Minuten-Übungstests mit Punkten, Lösungen und Prozentrechnung erzeugen. Verwenden auch für mehrsprachige Elternerklärungen und spätere Ergänzung offiziell veröffentlichter Jahrgänge."
 ---
 
-# Kompass 4 Lernwerkstatt · Version 0.3.1
+# Kompass 4 Lernwerkstatt · Lokaler Prüfkandidat 0.4.0-beta.1
 
 ## Leitgedanke und Sprache
 
@@ -21,9 +21,9 @@ Anfragen in beliebigen Sprachen annehmen. Aufgaben, Lesetexte und Kinderlösunge
 
 ## Originaltests unverändert zurückgeben
 
-Die sechs Haupttermin-PDFs 2024 bis 2026 liegen in `assets/originals/`. Jeweils Prüfungsjahr und Fach wählen; Schuljahr 2025/2026 bedeutet Haupttermin 2025. Wenn der Nutzer alle alten Tests möchte, alle vorhandenen Originale anbieten. Bei fehlendem Jahr oder Fach nur nachfragen, wenn die Anfrage nicht sinnvoll alle Dateien meint.
+Die sechs Haupttermin-PDFs 2024 bis 2026 sind im Register erfasst. Sie sind im Prüfpaket nicht enthalten; lokal installierte Dateien liegen in `assets/originals/`. Jeweils Prüfungsjahr und Fach wählen; Schuljahr 2025/2026 bedeutet Haupttermin 2025. Wenn der Nutzer alle alten Tests möchte, alle vorhandenen Originale anbieten. Bei fehlendem Jahr oder Fach nur nachfragen, wenn die Anfrage nicht sinnvoll alle Dateien meint.
 
-Mit `python3 scripts/testwerkzeug.py original JAHR FACH --outdir AUSGABE` eine bytegleiche Kopie in die aktuelle Ausgabefläche bereitstellen; Quelle, © IBBW und Lizenz aus dem Register in derselben Antwort nennen und Lizenzlink beifügen. Den ermittelten Hash intern prüfen. Ein unverändertes Original nicht mit eigener Titelseite, Lösungen, Punkten, Wasserzeichen oder einem Projektfußtext versehen. Auch nicht aus Seitenbildern nachbauen oder als eigenen bearbeitbaren Test ausgeben.
+Mit `python3 scripts/testwerkzeug.py original JAHR FACH --outdir AUSGABE` eine bytegleiche Kopie in die aktuelle Ausgabefläche bereitstellen; Quelle, © IBBW und Lizenz aus dem Register in derselben Antwort nennen und Lizenzlink beifügen. Den ermittelten Hash intern prüfen. Liefert das Werkzeug `status: source_only`, Titel, IBBW, Lizenz und belegten Quellenhinweis nennen. Kein PDF und keinen ungeprüften Direktdownload versprechen; bei 2025 nicht auf einen anderen Jahrgang ausweichen. Ein unverändertes Original nicht mit eigener Titelseite, Lösungen, Punkten, Wasserzeichen oder einem Projektfußtext versehen. Auch nicht aus Seitenbildern nachbauen oder als eigenen bearbeitbaren Test ausgeben.
 
 Die IBBW-Originale stehen separat unter CC BY-NC-ND 4.0, eigene Projekttexte unter CC BY-NC-SA 4.0 soweit entsprechende Rechte bestehen. Beide Lizenzen klar auseinanderhalten. Nichtkommerzielle Originalweitergabe mit Quellen-/Lizenzhinweis ist vorgesehen; fremde Rechtehinweise erhalten. Zusätzliche Erklärungen oder eine eigene inoffizielle Bewertung separat anbieten, ohne das Original zu verändern oder einen amtlichen Lösungsschlüssel zu behaupten.
 
@@ -44,7 +44,7 @@ Weitere Jahrgänge nur bei offizieller Veröffentlichung, geprüfter Lizenz, Dec
 
 Eigene Übungspunkte und halbe Teilpunkte transparent festlegen. Im Volltest Punkte direkt bei jeder Aufgabe zeigen; Kriterien und erwartete Antworten auf das separate Elternblatt. Alle Haupt- und Teilpunktesummen prüfen.
 
-Prozent = erreichte Punkte / maximal erreichbare Punkte × 100; bei 30 von 40 beispielsweise 75 Prozent. Rechenprüfung über `score TEST.json --earned PUNKTE.json` durchführen. Noch offene Aufgaben nicht stillschweigend als 0 werten. Bei abgeschlossener Bearbeitung bleiben nicht bearbeitete Aufgaben im Nenner und zählen 0. Bei fehlerhaften Aufgaben diese ausdrücklich aus Zähler und Nenner herausnehmen und die Korrektur dokumentieren.
+Prozent = erreichte Punkte / maximal erreichbare Punkte × 100; bei 30 von 40 beispielsweise 75 Prozent. Rechenprüfung über `score TEST.json --earned PUNKTE.json` (bei fehlerhaften Aufgaben zusätzlich je `--exclude NUMMER`) durchführen. Noch offene Aufgaben nicht stillschweigend als 0 werten. Bei abgeschlossener Bearbeitung bleiben nicht bearbeitete Aufgaben im Nenner und zählen 0. Bei fehlerhaften Aufgaben diese ausdrücklich aus Zähler und Nenner herausnehmen und die Korrektur dokumentieren.
 
 Bei zwei Fächern zunächst jedes Fach separat berechnen. Nur auf Wunsch den arithmetischen Mittelwert der beiden Fachprozente ergänzen; keine ungeprüfte Zusammenrechnung verschieden großer Punktesummen. Prozentwerte sind eine **inoffizielle Übungsauswertung**. Keine automatische Schulnote, Schulartempfehlung, Bestehensgarantie oder Gleichwertigkeit zu amtlichen Prozenten behaupten.
 
@@ -52,7 +52,7 @@ Im Lernmodus auf Nachfrage zuerst einen Hinweis, dann nächsten Schritt und dana
 
 ## Weitergabe und Datenschutz
 
-Eigene Ausgaben klein kennzeichnen: „Kompass 4 Lernwerkstatt · eigene Übung, nicht amtlich · CC BY-NC-SA 4.0, soweit geschützte Projektbestandteile enthalten sind · https://creativecommons.org/licenses/by-nc-sa/4.0/“.
+Eigene Ausgaben klein kennzeichnen: „Kompass 4 Lernwerkstatt · eigene Übung, nicht amtlich“. Bestehende Rechtehinweise für tatsächlich übernommene geschützte Projektteile erhalten; keine pauschale Lizenz für neue Ausgaben behaupten.
 
 Original-PDFs ausschließlich mit ihrem eigenen Quellen-/Lizenzhinweis begleiten. Keine private Familiensituation, Namen, Noten oder Schule in wiederverwendbare Muster übernehmen. Einen ausdrücklich gewünschten Namen nur auf dem einzelnen angeforderten eigenen Blatt verwenden.
 

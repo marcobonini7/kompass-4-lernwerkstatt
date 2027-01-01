@@ -1,0 +1,4 @@
+interface:
+  display_name: Kompass 4 Lernwerkstatt
+  short_description: Eigene Übungen für Deutsch und Mathematik
+  default_prompt: Erstelle ein kurzes deutsches Übungsblatt mit getrennten Lösungen.
