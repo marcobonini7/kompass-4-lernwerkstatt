@@ -1,6 +1,18 @@
 # Kompass 4 Lernwerkstatt
 
-Eigene Übungen für Deutsch und Mathematik in Klasse 4 – gedacht für Eltern und andere Bezugspersonen. Die Lernwerkstatt ist keine amtliche Prüfung oder Empfehlung.
+**Kostenlose Vorbereitung auf den Kompass-4-Test in Baden-Württemberg:** Übungen in Deutsch und Mathematik für die 4. Klasse, mit Lösungen zum Ausdrucken. Die Kompass 4 Lernwerkstatt ist ein unabhängiges, inoffizielles Angebot. Wer direkt loslegen möchte, findet die PDFs unter [Jetzt üben](#jetzt-üben--ohne-konto-und-ohne-installation).
+
+## Was ist der Kompass-4-Test?
+
+Kompass 4 ist eine Kompetenzmessung in der vierten Klasse. Sie erfasst den Leistungsstand in Deutsch und Mathematik und liefert eine Grundlage für die Beratung beim Übergang von der Grundschule auf eine weiterführende Schule (NAVi 4 BW). In Deutsch geht es etwa um Leseverstehen, Rechtschreibung und Sprachgebrauch; in Mathematik unter anderem um Rechnen, Geometrie und Größen. [Überblick und Aufgabenbereiche beim IBBW](https://ibbw-bw.de/%2CLde_DE/Startseite/Pruefungen%2B_%2BLernstandserhebungen/Kompass%2B4%2B_%2BKonzeption)
+
+Baden-Württemberg bot Kompass 4 [im Schuljahr 2023/2024 erstmals freiwillig an](https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/land-staerkt-beratungsgrundlage-bei-grundschulempfehlung). Seit **2024/2025** ist die Teilnahme an den öffentlichen Grundschulen des Landes verpflichtend. Für Schulen in freier Trägerschaft gelten je nach Anerkennung [unterschiedliche Regeln](https://km.baden-wuerttemberg.de/de/schule/schulartuebergreifend/faq-bildungsreform). Kompass 4 ist kein bundesweit einheitlicher Test. [Deutsche Schulen im Ausland](https://ibbw-bw.de/,Lde/Startseite/Pruefungen+_+Lernstandserhebungen/Kompass+4) können teilnehmen, wenn sie nach dem Bildungsplan Baden-Württembergs unterrichten.
+
+## Für wen ist die Lernwerkstatt gedacht?
+
+Vor allem für Familien mit einem Kind in der 4. Klasse, die zu Hause üben möchten, ohne erst Aufgaben zusammensuchen oder ein Heft kaufen zu müssen. Die getrennten Lösungsblätter helfen Eltern und anderen Bezugspersonen, Antworten und Rechenwege gemeinsam mit dem Kind zu besprechen. Für Familien, die sich erst im baden-württembergischen Schulsystem orientieren, und für mehrsprachige Familien gibt es einen einfachen Einstieg: Die Aufgaben bleiben auf Deutsch, Erklärungen für Erwachsene können im KI-Chat auch in einer anderen Sprache angefragt werden.
+
+Auch Lehrkräfte, Lernbegleitungen und Familien außerhalb Baden-Württembergs können die Blätter als zusätzliche Übungen für Klasse 4 nutzen. Für den Einstieg reichen ein paar Aufgaben zu einem Thema. Wer den Ablauf kennenlernen möchte, kann einen ganzen Übungstest bearbeiten. Die Punkte helfen beim Besprechen; sie sind keine Vorhersage des amtlichen Ergebnisses oder der Grundschulempfehlung.
 
 ## Jetzt üben – ohne Konto und ohne Installation
 
