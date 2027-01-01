@@ -1,5 +1,7 @@
 # Kompass 4 Lernwerkstatt
 
+**[English introduction ↓](#english-introduction)** · You can use this repository with an AI assistant in English or another language. The practice tests stay in German; instructions, explanations and marking help for parents can be in your language.
+
 **Kostenlose Vorbereitung auf den Kompass-4-Test in Baden-Württemberg:** Übungen in Deutsch und Mathematik für die 4. Klasse, mit Lösungen zum Ausdrucken. Die Kompass 4 Lernwerkstatt ist ein unabhängiges, inoffizielles Angebot. Wer direkt loslegen möchte, findet die PDFs unter [Jetzt üben](#jetzt-üben--ohne-konto-und-ohne-installation).
 
 ## Was ist der Kompass-4-Test?
@@ -10,9 +12,27 @@ Baden-Württemberg bot Kompass 4 [im Schuljahr 2023/2024 erstmals freiwillig an]
 
 ## Für wen ist die Lernwerkstatt gedacht?
 
-Vor allem für Familien mit einem Kind in der 4. Klasse, die zu Hause üben möchten, ohne erst Aufgaben zusammensuchen oder ein Heft kaufen zu müssen. Die getrennten Lösungsblätter helfen Eltern und anderen Bezugspersonen, Antworten und Rechenwege gemeinsam mit dem Kind zu besprechen. Für Familien, die sich erst im baden-württembergischen Schulsystem orientieren, und für mehrsprachige Familien gibt es einen einfachen Einstieg: Die Aufgaben bleiben auf Deutsch, Erklärungen für Erwachsene können im KI-Chat auch in einer anderen Sprache angefragt werden.
+Vor allem für Eltern und andere Bezugspersonen, die mit einem Kind in der 4. Klasse zu Hause üben möchten – auch wenn sie selbst wenig oder kein Deutsch sprechen. Gebt eurer KI den Link zu diesem Repository oder die passenden Aufgaben- und Lösungsblätter. Ihr könnt auf Englisch oder in eurer eigenen Sprache Fragen stellen, neue Übungen vorbereiten und die Antworten anhand des Lösungsblatts besprechen. Die Aufgaben fürs Kind bleiben auf Deutsch.
 
 Auch Lehrkräfte, Lernbegleitungen und Familien außerhalb Baden-Württembergs können die Blätter als zusätzliche Übungen für Klasse 4 nutzen. Für den Einstieg reichen ein paar Aufgaben zu einem Thema. Wer den Ablauf kennenlernen möchte, kann einen ganzen Übungstest bearbeiten. Die Punkte helfen beim Besprechen; sie sind keine Vorhersage des amtlichen Ergebnisses oder der Grundschulempfehlung.
+
+## English introduction
+
+Kompass 4 is a fourth-grade assessment in German and maths in Baden-Württemberg, Germany. The state uses it as part of the transition from primary to secondary school. This independent project offers free practice materials, not official tests. It's especially for parents and carers who want to help their child practise but speak little or no German.
+
+**Start with the [free printable PDFs](#jetzt-üben--ohne-konto-und-ohne-installation).** In the table below, **Aufgabenblatt** is the question booklet and **Lösungen für Erwachsene** is the answer key for adults. **Deutsch** means German and **Mathematik** means maths.
+
+**Use AI in your language.** Give your AI assistant the link to this repository. If it can't open links, paste the relevant instructions or share the practice sheet and answer key if your chat supports files. Ask it to explain the materials, prepare fresh exercises or help mark your child's answers. Keep the child's test in German and ask for explanations and feedback for yourself in English or another language. You can start with this prompt; no skill installation is needed for it:
+
+```text
+I don't speak much German. Use the Kompass 4 Lernwerkstatt materials I share.
+Explain the instructions to me in English. When I ask for new exercises,
+write the questions for my child in German and keep the answers separate.
+When I share an answer, help me mark it against the answer key and explain
+in English what was right, what needs work, and what to practise next.
+```
+
+Replace “English” with your preferred language. Remove names and school details before sharing answers, and double-check the AI's marking against the answer key. The practice scores are not official results.
 
 ## Jetzt üben – ohne Konto und ohne Installation
 
