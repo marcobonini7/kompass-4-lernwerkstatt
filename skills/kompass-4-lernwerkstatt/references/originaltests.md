@@ -1,6 +1,6 @@
 # Originaltests ausgeben und aktualisieren
 
-Die sechs Haupttermin-PDFs für Deutsch und Mathematik 2024 bis 2026 sind registriert, aber nicht Teil des portablen Prüfpakets. Für eine lokale Ausgabe jeweils die eigene rechtmäßig bezogene, unveränderte PDF unter dem registrierten Pfad in `../assets/originals/` ablegen. Dateipfade, Herausgeber, Quellen, Downloadquellen, Seitenzahlen, SHA-256 und Lizenznachweise stehen in [originale.json](../assets/originale.json). Die eigenständigen Begleitangaben liegen unter [Quellen und Lizenzen](../assets/originals/QUELLEN_UND_LIZENZEN.md).
+Die sechs Haupttermin-PDFs für Deutsch und Mathematik 2024 bis 2026 sind registriert, aber nicht Teil des portablen Release-Pakets. Für eine lokale Ausgabe jeweils die eigene rechtmäßig bezogene, unveränderte PDF unter dem registrierten Pfad in `../assets/originals/` ablegen. Dateipfade, Herausgeber, Quellen, Downloadquellen, Seitenzahlen, SHA-256 und Lizenznachweise stehen in [originale.json](../assets/originale.json). Die eigenständigen Begleitangaben liegen unter [Quellen und Lizenzen](../assets/originals/QUELLEN_UND_LIZENZEN.md).
 
 ## Verifiziertes Lizenzfundament
 

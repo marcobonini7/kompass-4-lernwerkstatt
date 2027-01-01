@@ -4,7 +4,7 @@ Stand: 5. Dezember 2026. Unabhängige private Sammlung, keine amtliche Anerkennu
 
 ## Original-PDFs und Lizenzen
 
-Sechs Haupttermin-PDFs 2024 bis 2026 sind im Register erfasst; im portablen Prüfpaket sind sie nicht enthalten. Vollständige Quellen, Dateipfade, Lizenznachweise und SHA-256 stehen in [../assets/originale.json](../assets/originale.json); die Hinweise zur Ausgabe stehen in [originaltests.md](originaltests.md).
+Sechs Haupttermin-PDFs 2024 bis 2026 sind im Register erfasst; im portablen Release-Paket sind sie nicht enthalten. Vollständige Quellen, Dateipfade, Lizenznachweise und SHA-256 stehen in [../assets/originale.json](../assets/originale.json); die Hinweise zur Ausgabe stehen in [originaltests.md](originaltests.md).
 
 - [IBBW: Kompass 4](https://ibbw-bw.de/,Lde/Startseite/Pruefungen+_+Lernstandserhebungen/Kompass+4)
 - [IBBW: Konzeption, Lizenz und Testhefte 2026](https://ibbw-bw.de/%2CLde_DE/Startseite/Pruefungen%2B_%2BLernstandserhebungen/Kompass%2B4-%2BKonzeption)

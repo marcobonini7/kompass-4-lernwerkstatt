@@ -22,7 +22,7 @@ Eltern können Material ausdrucken; das Kind arbeitet selbstständig. Anschließ
 
 ## Rechte und Qualität
 
-Für eigene Materialien aus der Ausgangsversion gilt der bisherige Hinweis CC BY-NC-SA 4.0, soweit entsprechende Rechte bestehen. Der lokale Prüfkandidat erteilt keine neue Lizenz. Quelle nennen, Lizenz verlinken und Änderungen kennzeichnen; veröffentlichte Bearbeitungen unter gleichen Bedingungen halten. Die IBBW-Originale stehen separat unter CC BY-NC-ND 4.0. Das portable Paket enthält nur Quellenhinweise; lokal vorhandene Originale bleiben unverändert. Sie dürfen nicht unter unsere Projektlizenz umetikettiert werden.
+Eigene schutzfähige Lernmaterialien stehen unter CC BY-NC-SA 4.0. Der eigene Python-Code steht separat unter PolyForm Noncommercial 1.0.0. Für die CC-lizenzierten Materialien Quelle nennen, Lizenz verlinken und Änderungen kennzeichnen; veröffentlichte Bearbeitungen unter gleichen Bedingungen halten. Die IBBW-Originale stehen separat unter CC BY-NC-ND 4.0. Das portable Paket enthält nur Quellenhinweise; lokal vorhandene Originale bleiben unverändert. Sie dürfen nicht unter unsere Projektlizenz umetikettiert werden.
 
 Das Projekt erhebt keine eigene Gebühr. Externe KI-Dienste haben eigene Zugangsbedingungen und eventuell Kosten. Eine absolute Verkaufssperre für alle unabhängigen KI-Ausgaben kann eine Lizenz nicht garantieren; siehe [lizenz.md](lizenz.md).
 

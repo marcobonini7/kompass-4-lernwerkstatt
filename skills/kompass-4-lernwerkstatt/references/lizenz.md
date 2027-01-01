@@ -1,6 +1,6 @@
 # Lizenz und Weitergabe
 
-Die Ausgangsversion 0.3.1 kennzeichnet schutzfähige eigene Textmaterialien und damalige Werkzeuge als **CC BY-NC-SA 4.0**. Die verwendete Version nennen, Lizenz verlinken und Änderungen kennzeichnen. Der lokale Prüfkandidat erteilt keine neue Lizenz; die Entscheidung für neue Teile und Python-Code bleibt vorbehalten. Keine amtliche Anerkennung.
+Eigene schutzfähige Lernmaterialien und Skill-Texte stehen unter **CC BY-NC-SA 4.0**. Die verwendete Version nennen, Lizenz verlinken und Änderungen kennzeichnen. Der eigene Python-Code steht unter der [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0); Bildungseinrichtungen dürfen ihn nach der dortigen Ausnahme unabhängig von ihrer Finanzierung verwenden. Bereits wirksam erteilte Rechte aus früheren Fassungen bleiben unberührt. Keine amtliche Anerkennung.
 
 - [Zusammenfassung der Standardlizenz](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de)
 - [Verbindlicher unveränderter Lizenztext](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de)
@@ -23,7 +23,7 @@ Hintergrund: [Creative Commons zu generativer KI](https://creativecommons.org/20
 
 ## Externe Originale und Bezeichnung
 
-IBBW-Testhefte behalten ihre eigenen Rechte: die hier enthaltenen Ausgaben 2024 bis 2026 stehen unter CC BY-NC-ND 4.0, nachgewiesen über die jeweilige offizielle Veröffentlichungsseite beziehungsweise ihr Archiv. Ihre Bearbeitungsbeschränkung wird hier nicht aufgehoben. Im portablen Prüfpaket liegen keine Original-PDFs bei. Lokal installierte Originale werden nur unverändert und mit getrenntem Rechtehinweis ausgegeben. Das Originalregister und die Begleitdateien dokumentieren ihre jeweils nachgewiesene CC BY-NC-ND-4.0-Lizenz. Sie gehören ausdrücklich nicht zu den unter CC BY-NC-SA freigegebenen eigenen Materialien.
+IBBW-Testhefte behalten ihre eigenen Rechte: die hier nachgewiesenen Ausgaben 2024 bis 2026 stehen unter CC BY-NC-ND 4.0, nachgewiesen über die jeweilige offizielle Veröffentlichungsseite beziehungsweise ihr Archiv. Ihre Bearbeitungsbeschränkung wird hier nicht aufgehoben. Im portablen Release-Paket liegen keine Original-PDFs bei. Lokal installierte Originale werden nur unverändert und mit getrenntem Rechtehinweis ausgegeben. Das Originalregister und die Begleitdateien dokumentieren ihre jeweils nachgewiesene CC BY-NC-ND-4.0-Lizenz. Sie gehören ausdrücklich nicht zu den unter CC BY-NC-SA freigegebenen eigenen Materialien.
 
 Wegen des kommerziellen Nutzungsausschlusses das Projekt als „öffentlich einsehbar, kostenlos und nichtkommerziell weiterentwickelbar“ bezeichnen. Dies ist kein Open Source im strengen Sinn der [Open Source Definition](https://opensource.org/osd), die kommerzielle Nutzung einschließt.
 

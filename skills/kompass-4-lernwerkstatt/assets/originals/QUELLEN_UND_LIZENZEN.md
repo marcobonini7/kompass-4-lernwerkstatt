@@ -1,6 +1,6 @@
 # IBBW-Originaltests: Quellen und Lizenzen
 
-Diese vier PDFs sind unveränderte Drittmaterialien. Sie stehen separat unter CC BY-NC-ND 4.0 und nicht unter der Projektlizenz CC BY-NC-SA. Keine amtliche Unterstützung des Projekts wird behauptet.
+Die sechs nachfolgend dokumentierten Original-PDFs sind Drittmaterialien und werden im Release nicht mitgeliefert. Sie stehen separat unter CC BY-NC-ND 4.0 und nicht unter der Projektlizenz CC BY-NC-SA. Keine amtliche Unterstützung des Projekts wird behauptet.
 
 ## Kompass 4 Deutsch Haupttermin 2024
 
@@ -72,20 +72,20 @@ Unverändert; SHA-256: 16fafa4bd86b2a4870ef75c8e87ca2cf4f9ffe126a2c1469fcd0a6737
 
 Datei: Kompass_4_Deutsch_2026_Original.pdf
 
-Herausgeber/Rechtehinweis: Institut für Bildungsanalysen Baden-Württemberg (IBBW), © IBBW  
-Originalquelle: https://ibbw-bw.de/site/pbs-bw-rebrush2024/get/documents_E205143118/KULTUS.Dachmandant/KULTUS/Dienststellen/ibbw/Kompetenzmessung/dokumente/Kompass%204/Kompass%204_Deutsch_2025_2026.pdf  
-Lizenznachweis: https://ibbw-bw.de/%2CLde_DE/Startseite/Pruefungen%2B_%2BLernstandserhebungen/Kompass%2B4-%2BKonzeption  
-Lizenz: [CC BY-NC-ND 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/)  
-Unverändert abgerufen am 2026-12-05; 12 PDF-Seiten.  
+Herausgeber/Rechtehinweis: Institut für Bildungsanalysen Baden-Württemberg (IBBW), © IBBW
+Originalquelle: https://ibbw-bw.de/site/pbs-bw-rebrush2024/get/documents_E205143118/KULTUS.Dachmandant/KULTUS/Dienststellen/ibbw/Kompetenzmessung/dokumente/Kompass%204/Kompass%204_Deutsch_2025_2026.pdf
+Lizenznachweis: https://ibbw-bw.de/%2CLde_DE/Startseite/Pruefungen%2B_%2BLernstandserhebungen/Kompass%2B4-%2BKonzeption
+Lizenz: [CC BY-NC-ND 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+Unverändert abgerufen am 2026-12-05; 12 PDF-Seiten.
 SHA-256: `fe03895153d113c1fb8f5a08a9333be313bb7f97be9bda8d221955918292c1ee`
 
 ## Kompass 4 Mathematik Haupttermin 2026
 
 Datei: Kompass_4_Mathematik_2026_Original.pdf
 
-Herausgeber/Rechtehinweis: Institut für Bildungsanalysen Baden-Württemberg (IBBW), © IBBW  
-Originalquelle: https://ibbw-bw.de/site/pbs-bw-rebrush2024/get/documents_E-319352101/KULTUS.Dachmandant/KULTUS/Dienststellen/ibbw/Kompetenzmessung/dokumente/Kompass%204/Kompass%204_Mathematik_2025_2026.pdf  
-Lizenznachweis: https://ibbw-bw.de/%2CLde_DE/Startseite/Pruefungen%2B_%2BLernstandserhebungen/Kompass%2B4-%2BKonzeption  
-Lizenz: [CC BY-NC-ND 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/)  
-Unverändert abgerufen am 2026-12-05; 12 PDF-Seiten.  
+Herausgeber/Rechtehinweis: Institut für Bildungsanalysen Baden-Württemberg (IBBW), © IBBW
+Originalquelle: https://ibbw-bw.de/site/pbs-bw-rebrush2024/get/documents_E-319352101/KULTUS.Dachmandant/KULTUS/Dienststellen/ibbw/Kompetenzmessung/dokumente/Kompass%204/Kompass%204_Mathematik_2025_2026.pdf
+Lizenznachweis: https://ibbw-bw.de/%2CLde_DE/Startseite/Pruefungen%2B_%2BLernstandserhebungen/Kompass%2B4-%2BKonzeption
+Lizenz: [CC BY-NC-ND 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+Unverändert abgerufen am 2026-12-05; 12 PDF-Seiten.
 SHA-256: `230235d056a3b1fba788ddf4fb8dc544698468736f5f0134e183cf2caa5afa32`

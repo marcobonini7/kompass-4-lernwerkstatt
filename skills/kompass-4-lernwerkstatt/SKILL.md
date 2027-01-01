@@ -3,7 +3,7 @@ name: kompass-4-lernwerkstatt
 description: "IBBW-Originale lokal unverändert ausgeben oder belegte Quellen nennen; eigene Themenübungen und vollständige 45-Minuten-Übungstests mit Punkten, Lösungen und Prozentrechnung erzeugen. Verwenden auch für mehrsprachige Elternerklärungen und spätere Ergänzung offiziell veröffentlichter Jahrgänge."
 ---
 
-# Kompass 4 Lernwerkstatt · Lokaler Prüfkandidat 0.4.0-beta.1
+# Kompass 4 Lernwerkstatt · Beta 0.4.0-beta.1
 
 ## Leitgedanke und Sprache
 
@@ -21,7 +21,7 @@ Anfragen in beliebigen Sprachen annehmen. Aufgaben, Lesetexte und Kinderlösunge
 
 ## Originaltests unverändert zurückgeben
 
-Die sechs Haupttermin-PDFs 2024 bis 2026 sind im Register erfasst. Sie sind im Prüfpaket nicht enthalten; lokal installierte Dateien liegen in `assets/originals/`. Jeweils Prüfungsjahr und Fach wählen; Schuljahr 2025/2026 bedeutet Haupttermin 2025. Wenn der Nutzer alle alten Tests möchte, alle vorhandenen Originale anbieten. Bei fehlendem Jahr oder Fach nur nachfragen, wenn die Anfrage nicht sinnvoll alle Dateien meint.
+Die sechs Haupttermin-PDFs 2024 bis 2026 sind im Register erfasst. Sie sind im Release nicht enthalten; lokal installierte Dateien liegen in `assets/originals/`. Jeweils Prüfungsjahr und Fach wählen; Schuljahr 2025/2026 bedeutet Haupttermin 2025. Wenn der Nutzer alle alten Tests möchte, alle vorhandenen Originale anbieten. Bei fehlendem Jahr oder Fach nur nachfragen, wenn die Anfrage nicht sinnvoll alle Dateien meint.
 
 Mit `python3 scripts/testwerkzeug.py original JAHR FACH --outdir AUSGABE` eine bytegleiche Kopie in die aktuelle Ausgabefläche bereitstellen; Quelle, © IBBW und Lizenz aus dem Register in derselben Antwort nennen und Lizenzlink beifügen. Den ermittelten Hash intern prüfen. Liefert das Werkzeug `status: source_only`, Titel, IBBW, Lizenz und belegten Quellenhinweis nennen. Kein PDF und keinen ungeprüften Direktdownload versprechen; bei 2025 nicht auf einen anderen Jahrgang ausweichen. Ein unverändertes Original nicht mit eigener Titelseite, Lösungen, Punkten, Wasserzeichen oder einem Projektfußtext versehen. Auch nicht aus Seitenbildern nachbauen oder als eigenen bearbeitbaren Test ausgeben.
 

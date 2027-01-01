@@ -1,6 +1,41 @@
 # Kompass 4 Lernwerkstatt
 
-Eigene Übungen für Deutsch und Mathematik in Klasse 4 – gedacht für Eltern und andere Bezugspersonen. Die Lernwerkstatt ist keine amtliche Prüfung oder Empfehlung. Dieser lokale Prüfkandidat ist noch nicht zur Veröffentlichung freigegeben.
+Eigene Übungen für Deutsch und Mathematik in Klasse 4 – gedacht für Eltern und andere Bezugspersonen. Die Lernwerkstatt ist keine amtliche Prüfung oder Empfehlung.
+
+## Jetzt üben – ohne Konto und ohne Installation
+
+| Fach | Aufgabenblatt | Lösungen für Erwachsene |
+| --- | --- | --- |
+| Deutsch | [Deutsch-Volltest (PDF)](https://github.com/marcobonini7/kompass-4-lernwerkstatt/releases/download/v0.4.0-beta.1/Deutsch_Uebungstest_45_Minuten.pdf) | [Deutsch-Lösungen (PDF)](https://github.com/marcobonini7/kompass-4-lernwerkstatt/releases/download/v0.4.0-beta.1/Deutsch_Uebungstest_45_Minuten_Loesungen.pdf) |
+| Mathematik | [Mathe-Volltest (PDF)](https://github.com/marcobonini7/kompass-4-lernwerkstatt/releases/download/v0.4.0-beta.1/Mathematik_Uebungstest_45_Minuten.pdf) | [Mathe-Lösungen (PDF)](https://github.com/marcobonini7/kompass-4-lernwerkstatt/releases/download/v0.4.0-beta.1/Mathematik_Uebungstest_45_Minuten_Loesungen.pdf) |
+
+Die Blätter sind eigene Übungen, keine amtlichen Kompass-4-Tests. Die 45 Minuten sind ein Richtwert; beim Üben ist kein Zeitlimit nötig.
+
+## Eigene Übungen mit einem normalen KI-Chat
+
+Diesen Starttext kopieren und das Thema ersetzen. Dafür muss kein Skill installiert sein:
+
+```text
+Erstelle sechs eigene, kurze Übungsaufgaben für Klasse 4 zum Thema [z. B. Stellenwerte].
+Schreibe auf Deutsch und zeige zuerst nur die Aufgaben. Gib danach getrennt
+Lösungen und kurze Erklärungen für Erwachsene aus. Prüfe jede Lösung und nenne
+bei Bedarf Teilpunkte. Verwende keine Aufgaben aus amtlichen Originaltests.
+```
+
+Das ist eine Textanleitung, kein installiertes Werkzeug. Rechenwege und Lösungen vor dem Einsatz kurz gegenprüfen. Keine persönlichen Daten von Kindern eingeben.
+
+## Skill herunterladen und installieren
+
+[Kompass-4-Skill als ZIP](https://github.com/marcobonini7/kompass-4-lernwerkstatt/releases/download/v0.4.0-beta.1/kompass-4-skill.zip) herunterladen und entpacken. Den vollständigen Ordner `skills/kompass-4-lernwerkstatt` mit seinen Unterordnern verwenden:
+
+| Client | Installation und Stand |
+| --- | --- |
+| Hermes | Den übergeordneten Ordner `skills` einbinden (siehe unten). Das Laden aus dem ZIP ist getestet. |
+| Claude Code | `kompass-4-lernwerkstatt` nach `~/.claude/skills/` kopieren. In einer frischen Sitzung `/kompass-4-lernwerkstatt` aufrufen. Dieser Client wurde mit dem Paket noch nicht praktisch getestet. |
+| OpenAI Codex | Den Ordner nach `~/.agents/skills/` kopieren oder in `.agents/skills/` eines Projekts ablegen. In einer frischen Sitzung über `$kompass-4-lernwerkstatt` auswählen. Dieser Client wurde mit dem Paket noch nicht praktisch getestet. |
+| ChatGPT im Browser | Noch kein installierbares ChatGPT-Plugin für diese Beta. Den Starttext oben verwenden. |
+
+Der Download ist kostenlos. KI-Clients können eigene Tarife oder Nutzungslimits haben. Das Erstellen von PDFs im Client setzt Python mit ReportLab und die Möglichkeit zur Skriptausführung voraus. Für die fertigen PDFs oben ist das nicht nötig.
 
 ## Was der Skill anbietet
 
@@ -54,4 +89,4 @@ Keine Namen, Schulnoten, Fotos oder Schulunterlagen in einen Chat oder Fehlerber
 
 `python -m pip install -r requirements-test.txt` und `python -m pytest -q` aus dem Repo-Root. Der öffentliche Testlauf überspringt absichtlich sechs lokale Originaldateiprüfungen, wenn `KOMPASS_ORIGINALS_DIR` fehlt.
 
-[Rechtehinweise des Prüfkandidaten](LICENSE.md) unterscheiden eigene Bestandteile, IBBW-Originale und Abhängigkeiten. Ziel für die Veröffentlichung: kostenlos und nichtkommerziell nutzbar und weiterentwickelbar. Dieser Kandidat erteilt keine neue Lizenz; Einreichung und Veröffentlichung sind gesonderte Schritte.
+[Lizenzen](LICENSE.md): eigene Lernmaterialien unter CC BY-NC-SA 4.0; eigener Python-Code unter PolyForm Noncommercial 1.0.0. Nichtkommerzielles Nutzen, Kopieren, Anpassen und Weitergeben ist möglich. Für Bildungseinrichtungen gilt beim Code die Ausnahme des Lizenztexts unabhängig von ihrer Finanzierung. Nicht automatisch kommerziell nutzbar und keine OSI-Open-Source-Lizenz. IBBW-Originale werden nicht mitgeliefert und behalten ihre eigene Lizenz.

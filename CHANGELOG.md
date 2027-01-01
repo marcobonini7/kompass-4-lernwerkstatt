@@ -1,6 +1,6 @@
 # Änderungen
 
-## 0.4.0-beta.1 – lokaler Prüfkandidat
+## 0.4.0-beta.1 – erste öffentliche Beta
 
 - Gemeinsame, portable Skill-Quelle aus Version 0.3.1.
 - Fehlerhafte Aufgaben lassen sich aus Zähler und Nenner ausschließen. Offene und ausdrücklich mit null bewertete Aufgaben bleiben unterscheidbar.
