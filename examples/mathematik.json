@@ -1,0 +1,263 @@
+{
+  "subject": "Mathematik",
+  "duration_minutes": 45,
+  "reference_year": 2025,
+  "reading_minutes": 0,
+  "review_minutes": 5,
+  "tasks": [
+    {
+      "id": 1,
+      "pattern": "M05",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Rechne.\na) 368 + 457\nb) 804 − 267",
+      "solution": "a) 825. b) 537.",
+      "rubric": [{"criterion": "a) 825", "points": 1}, {"criterion": "b) 537", "points": 1}],
+      "answer_lines": 2
+    },
+    {
+      "id": 2,
+      "pattern": "M03",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Für eine Vogelausstellung hängen 36 Bilder im Flur und 28 weitere im Treppenhaus. Wie viele Bilder hängen insgesamt? Schreibe eine Rechnung und eine Antwort.",
+      "solution": "36 + 28 = 64. Insgesamt hängen 64 Bilder.",
+      "rubric": [{"criterion": "Passende Addition 36 + 28 oder gleichwertiger Rechenweg.", "points": 1}, {"criterion": "64 Bilder als Antwort; die Einheit muss klar sein.", "points": 1}],
+      "answer_lines": 2
+    },
+    {
+      "id": 3,
+      "pattern": "M06",
+      "points": 2,
+      "minutes": 1,
+      "prompt": "Zwischen welchen beiden aufeinanderfolgenden Zehnerzahlen liegt 6704? Schreibe zuerst die kleinere Zahl und dann die größere auf.",
+      "solution": "6700 < 6704 < 6710. Die Nachbarzehner sind 6700 und 6710.",
+      "rubric": [{"criterion": "6700 als kleinerer Nachbarzehner.", "points": 1}, {"criterion": "6710 als größerer Nachbarzehner.", "points": 1}],
+      "answer_lines": 1
+    },
+    {
+      "id": 4,
+      "pattern": "M01",
+      "points": 3,
+      "minutes": 3,
+      "prompt": "Schreibe die fehlenden Zahlen auf.\na) 8 · 7 = ___\nb) 96 : 4 = ___\nc) 9 · ___ = 72",
+      "solution": "a) 56. b) 24. c) 8.",
+      "rubric": [{"criterion": "a) 56", "points": 1}, {"criterion": "b) 24", "points": 1}, {"criterion": "c) 8", "points": 1}],
+      "answer_lines": 2
+    },
+    {
+      "id": 5,
+      "pattern": "M07",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Zwei Rechenschritte wechseln sich immer ab. Setze die Folge mit zwei Zahlen fort: 74, 94, 87, 107, 100, ___, ___.",
+      "solution": "120, 113. Es geht abwechselnd 20 nach oben und 7 nach unten.",
+      "rubric": [{"criterion": "120 an erster Stelle.", "points": 0.5}, {"criterion": "113 an zweiter Stelle oder vom eigenen ersten Ergebnis aus korrekt 7 abgezogen.", "points": 0.5}],
+      "answer_lines": 1
+    },
+    {
+      "id": 6,
+      "pattern": "M08",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "In 3 Schachteln liegen je 8 Knöpfe. Welche zwei Darstellungen passen genau dazu? Schreibe die beiden Buchstaben auf.\nA: 8 + 8 + 8\nB: 3 + 8\nC: 8 Schachteln mit je 3 Knöpfen\nD: 3-mal eine Achtergruppe",
+      "solution": "A und D. Beide zeigen drei Achtergruppen. B addiert zwei Zahlen statt drei Achtergruppen. C hat zwar auch 24 Knöpfe, zeigt aber acht Dreiergruppen.",
+      "rubric": [{"criterion": "1 P bei mehr richtigen als falschen genannten Buchstaben; Wiederholungen zählen nicht mehrfach.", "points": 1}, {"criterion": "1 weiterer P nur für A und D ohne einen falschen Buchstaben.", "points": 1}],
+      "answer_lines": 1
+    },
+    {
+      "id": 7,
+      "pattern": "M09",
+      "points": 2,
+      "minutes": 3,
+      "prompt": "In einer Zahlenmauer steht auf jedem Stein die Summe der beiden Steine direkt darunter. Unten stehen die Zahlen 4, 9 und 15 in drei Steinen. Ordne sie so, dass die Zahl ganz oben möglichst groß wird. Schreibe die untere Reihe von links nach rechts auf. Begründe kurz deine Anordnung.",
+      "solution": "4, 15, 9 oder 9, 15, 4. Die mittlere Zahl wird in beiden Summen darüber mitgezählt. Darum muss dort die 15 stehen. Oben steht dann 43.",
+      "rubric": [{"criterion": "Gültige untere Reihe in einer der beiden Reihenfolgen mit 15 in der Mitte.", "points": 1}, {"criterion": "Erklärt, dass die mittlere Grundzahl zweimal eingeht, oder zeigt durch vollständigen Vergleich, dass 15 in der Mitte den höchsten Wert ergibt.", "points": 1}],
+      "answer_lines": 3
+    },
+    {
+      "id": 8,
+      "pattern": "M10",
+      "points": 2,
+      "minutes": 1,
+      "prompt": "Du hast 6 Hunderter, 14 Zehner und 3 Einer.\na) Bündle 10 Zehner zu einem Hunderter. Wie viele Zehner bleiben danach übrig?\nb) Welche Zahl stellen alle Bündel und Einer zusammen dar?",
+      "solution": "a) 4 Zehner. b) 7 Hunderter, 4 Zehner und 3 Einer ergeben 743.",
+      "rubric": [{"criterion": "a) 4 Zehner.", "points": 1}, {"criterion": "b) 743.", "points": 1}],
+      "answer_lines": 2
+    },
+    {
+      "id": 9,
+      "pattern": "M11",
+      "points": 2,
+      "minutes": 1,
+      "prompt": "Welche Zahl liegt genau in der Mitte?\na) zwischen 286 und 354\nb) zwischen 490 und 530",
+      "solution": "a) 320: jeweils 34 Abstand. b) 510: jeweils 20 Abstand.",
+      "rubric": [{"criterion": "a) 320", "points": 1}, {"criterion": "b) 510", "points": 1}],
+      "answer_lines": 1
+    },
+    {
+      "id": 10,
+      "pattern": "M12",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Rechne 462 − 197. Ziehe zuerst 200 ab. Schreibe, wie du danach ausgleichst, und nenne das Ergebnis.",
+      "solution": "462 − 200 = 262. Damit habe ich 3 zu viel abgezogen. Ich rechne 262 + 3 = 265.",
+      "rubric": [{"criterion": "Gleicht mit +3 aus oder beschreibt denselben Ausgleich in Worten.", "points": 1}, {"criterion": "Ergebnis 265; bei richtigem Ausgleich auch korrektes Ergebnis aus einem erkennbaren falschen Zwischenwert.", "points": 1}],
+      "answer_lines": 2
+    },
+    {
+      "id": 11,
+      "pattern": "M13",
+      "points": 1,
+      "minutes": 2,
+      "prompt": "Fülle die freie Ecke von Teil A so aus, dass ein Rechteck entsteht. Welches Teil passt genau, B oder C? Du darfst das Teil schieben und drehen. Die Teile dürfen nicht übereinanderliegen.",
+      "solution": "B passt: Um eine Vierteldrehung gedreht füllt es die ganze rechteckige Ecke von A. Die Stufen von C lassen sich nicht genau in die Ecke einpassen.",
+      "rubric": [{"criterion": "Nur B gewählt oder B eindeutig als Ergänzung eingezeichnet.", "points": 1}],
+      "answer_lines": 1,
+      "figure": {
+        "type": "polygons", "scale": 17, "height_mm": 26,
+        "shapes": [
+          {"label": "A", "points": [[0,0],[4,0],[4,1],[1,1],[1,3],[0,3]]},
+          {"label": "B", "offset": [6,0], "points": [[0,0],[2,0],[2,3],[0,3]]},
+          {"label": "C", "offset": [10,0], "points": [[0,0],[3,0],[3,1],[2,1],[2,2],[1,2],[1,3],[0,3]]}
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "pattern": "M14",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Alle Kästchen sind gleich groß. Aus wie vielen Kästchen besteht Figur A? Aus wie vielen besteht Figur B? Welche Figur bedeckt mehr Fläche oder sind beide gleich groß?",
+      "solution": "A: 7 Kästchen. B: 7 Kästchen. Beide bedecken gleich viel Fläche.",
+      "rubric": [{"criterion": "A: 7 Kästchen.", "points": 0.5}, {"criterion": "B: 7 Kästchen.", "points": 0.5}, {"criterion": "Richtiger Flächenvergleich; bei einem Zählfehler auch ein Vergleich, der zu den selbst ermittelten Anzahlen passt.", "points": 1}],
+      "answer_lines": 2,
+      "figure": {
+        "type": "grid", "scale": 18, "height_mm": 28,
+        "cells": [[0,0,"A"],[1,0],[2,0],[0,1],[1,1],[2,1],[0,2],[5,0,"B"],[6,0],[7,0],[8,0],[6,1],[7,1],[7,2]]
+      }
+    },
+    {
+      "id": 13,
+      "pattern": "M15",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Welche Figur ist die Vorlage nach einer Drehung: A, B oder C? Du darfst die Vorlage in Gedanken drehen und schieben, aber nicht umdrehen wie ein Blatt. Schreibe den Buchstaben auf.",
+      "solution": "B. Eine Vierteldrehung nach links und anschließendes Verschieben ergeben B. A ist gespiegelt, C hat einen anderen Umriss.",
+      "rubric": [{"criterion": "Nur B gewählt.", "points": 1}],
+      "answer_lines": 1,
+      "figure": {
+        "type": "polygons", "scale": 16, "height_mm": 26,
+        "shapes": [
+          {"label": "Vorlage", "points": [[0,0],[3,0],[3,1],[1,1],[1,2],[0,2]]},
+          {"label": "A", "offset": [5,0], "points": [[3,0],[0,0],[0,1],[2,1],[2,2],[3,2]]},
+          {"label": "B", "offset": [10,0], "points": [[2,0],[2,3],[1,3],[1,1],[0,1],[0,0]]},
+          {"label": "C", "offset": [14,0], "points": [[1,0],[2,0],[2,1],[3,1],[3,2],[0,2],[0,1],[1,1]]}
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "pattern": "M16",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Zeichne alle Spiegelachsen direkt in die Figur ein.",
+      "solution": "Es gibt genau zwei Spiegelachsen: waagerecht durch die beiden Spitzen und senkrecht durch die Mitte der oberen und der unteren Kante.",
+      "rubric": [{"criterion": "Waagerechte Achse durch die Spitzen eingezeichnet, ohne falsche Zusatzachse.", "points": 1}, {"criterion": "Senkrechte Achse durch die Kantenmitten eingezeichnet, ohne falsche Zusatzachse.", "points": 1}],
+      "answer_lines": 0,
+      "figure": {
+        "type": "polygons", "scale": 18, "height_mm": 32,
+        "shapes": [{"offset": [1,0], "points": [[0,2],[2,0],[6,0],[8,2],[6,4],[2,4]]}]
+      }
+    },
+    {
+      "id": 15,
+      "pattern": "M17",
+      "points": 2,
+      "minutes": 3,
+      "prompt": "Zum Würfelgebäude gehört dieser Bauplan. In jeder Reihe stehen die Stapelhöhen von links nach rechts. Eine 0 bedeutet: Hier steht kein Würfelstapel.\nVordere Reihe: 1, 0, 1. Mittlere Reihe: 3, 1, 0. Hintere Reihe: 1, 2, 1.\nSchau gedanklich von rechts auf das Gebäude. Schreibe die sichtbare Höhe jeder Reihe auf: zuerst vorne, dann in der Mitte, zuletzt hinten.",
+      "solution": "Von vorne nach hinten: 1, 3, 2 Würfel hoch. Von rechts liegen die Stapel einer Reihe hintereinander. Der höchste Stapel bestimmt die sichtbare Höhe, auch wenn er weiter links steht.",
+      "rubric": [{"criterion": "Vordere Höhe 1 und hintere Höhe 2 richtig zugeordnet.", "points": 1}, {"criterion": "Mittlere Höhe 3 richtig zugeordnet.", "points": 1}],
+      "answer_lines": 1,
+      "height_map": [[1,0,1],[3,1,0],[1,2,1]],
+      "right_view": [1,3,2],
+      "figure": {"type": "cubes", "scale": 15, "height_mm": 38, "heights": [[1,0,1],[3,1,0],[1,2,1]]}
+    },
+    {
+      "id": 16,
+      "pattern": "M18",
+      "points": 1,
+      "minutes": 2,
+      "prompt": "Die grauen Quadrate sind fünf Seitenflächen eines Würfels. Welches gestrichelte Quadrat muss dazukommen, damit sich daraus ein Würfel falten lässt: A, B oder C? Schreibe den Buchstaben auf.",
+      "solution": "Nur B ergibt ein Würfelnetz. Bei A entsteht ein Block aus vier Quadraten, der sich nicht um eine Würfelecke falten lässt. Bei C ist die gerade Reihe zu lang: Die erste und fünfte Fläche würden sich überdecken.",
+      "rubric": [{"criterion": "Nur B gewählt oder ausschließlich das Quadrat B markiert.", "points": 1}],
+      "answer_lines": 1,
+      "figure": {
+        "type": "net", "scale": 21, "height_mm": 32,
+        "cells": [[0,0],[1,0],[2,0],[3,0],[1,-1]],
+        "candidates": [[2,-1,"A"],[1,1,"B"],[4,0,"C"]]
+      },
+      "net_check": {"complete_cells": [[0,0],[1,0],[2,0],[3,0],[1,-1],[1,1]]}
+    },
+    {
+      "id": 17,
+      "pattern": "M19",
+      "points": 3,
+      "minutes": 3,
+      "prompt": "Am Gartenstand kostet ein Saatband 1,35 € und eine Tüte Blumensamen 2,45 €. Du kaufst zwei Saatbänder und eine Tüte Blumensamen. Du bezahlst mit einem 10-Euro-Schein. Wie viel Geld bekommst du zurück? Zeige deinen Rechenweg.",
+      "solution": "Zwei Saatbänder kosten 2,70 €. Mit der Tüte sind es 5,15 €. Von 10,00 € bleiben 4,85 € Rückgeld.",
+      "rubric": [{"criterion": "Zwei Saatbänder korrekt einbezogen (2,70 € oder gleichwertiger Ausdruck).", "points": 1}, {"criterion": "Gesamtpreis 5,15 € oder zum erkennbaren eigenen Teilergebnis korrekt addiert.", "points": 1}, {"criterion": "Rückgeld 4,85 € oder zu einem erkennbaren falschen Gesamtpreis korrekt und mit passender Einheit berechnet.", "points": 1}],
+      "answer_lines": 3
+    },
+    {
+      "id": 18,
+      "pattern": "M20",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Die Bastelrunde beginnt um 10:46 Uhr und dauert 28 Minuten. Um wie viel Uhr ist sie zu Ende? Zeige kurz, wie du gerechnet hast.",
+      "solution": "Von 10:46 Uhr bis 11:00 Uhr vergehen 14 Minuten. Es bleiben noch 14 Minuten. Die Bastelrunde endet um 11:14 Uhr.",
+      "rubric": [{"criterion": "Nachvollziehbarer Rechenweg mit richtigem Stundenübergang, auch durch einen passenden Zeitstrahl.", "points": 1}, {"criterion": "11:14 Uhr als Endzeit.", "points": 1}],
+      "answer_lines": 2
+    },
+    {
+      "id": 19,
+      "pattern": "M21",
+      "points": 2,
+      "minutes": 1,
+      "prompt": "Welche Angabe passt ungefähr? Schreibe zu a) und b) jeweils eine Angabe auf.\na) Länge eines Esslöffels: 18 mm, 18 cm oder 18 m?\nb) Was in einen kleinen Trinkbecher passt: 2 ml, 200 ml oder 20 l?",
+      "solution": "a) Etwa 18 cm. b) Etwa 200 ml.",
+      "rubric": [{"criterion": "a) Nur 18 cm gewählt.", "points": 1}, {"criterion": "b) Nur 200 ml gewählt.", "points": 1}],
+      "answer_lines": 1
+    },
+    {
+      "id": 20,
+      "pattern": "M02",
+      "points": 2,
+      "minutes": 2,
+      "prompt": "Auf einer Bastelkarte sind zwei Schlitze. Schlitz A ist 9 cm lang, Schlitz B ist 75 mm lang.\na) Gib die Länge von A in Millimetern an.\nb) Welcher Schlitz ist länger und um wie viele Millimeter?",
+      "solution": "a) 9 cm = 90 mm. b) Schlitz A ist 15 mm länger: 90 mm − 75 mm = 15 mm.",
+      "rubric": [{"criterion": "a) 90 mm; die Einheit darf sich aus dem Aufgabenteil ergeben.", "points": 1}, {"criterion": "b) A und 15 mm; bei einem Umrechnungsfehler auch ein korrekter Vergleich mit richtig berechnetem Unterschied aus dem eigenen Wert in a).", "points": 1}],
+      "answer_lines": 2
+    },
+    {
+      "id": 21,
+      "pattern": "M04",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "Ein Glücksrad hat gelbe und lila Felder und keine anderen. Nach dem Drehen zeigt der Zeiger auf genau ein Feld. Was ist sicher, was ist möglich, aber nicht sicher?\na) Das Feld ist lila.\nb) Das Feld ist gelb oder lila.",
+      "solution": "a) Möglich, aber nicht sicher: Es gibt lila und gelbe Felder. b) Sicher: Es gibt keine andere Farbe.",
+      "rubric": [{"criterion": "a) Als möglich, aber nicht sicher eingeordnet; ‚möglich‘ reicht bei dieser Gegenüberstellung.", "points": 0.5}, {"criterion": "b) Als sicher eingeordnet.", "points": 0.5}],
+      "answer_lines": 1
+    },
+    {
+      "id": 22,
+      "pattern": "M22",
+      "points": 1,
+      "minutes": 1,
+      "prompt": "In beiden Beuteln sind gleich große Chips mit Sternen oder Kreisen. Du mischst die Chips im Beutel und ziehst blind einen davon. Ein Stern gewinnt. In Beutel A liegen 2 Sterne und 3 Kreise. Beutel B soll 10 Chips enthalten. Wie viele davon müssen Sterne sein, damit die Gewinnchance in beiden Beuteln gleich ist?",
+      "solution": "4 Sterne. Beutel B kann zwei Kopien des Inhalts von A enthalten: 4 Sterne und 6 Kreise. So bleibt der Anteil der Sterne gleich.",
+      "rubric": [{"criterion": "4 Sterne (die Zahl 4 reicht).", "points": 1}],
+      "answer_lines": 1
+    }
+  ]
+}
